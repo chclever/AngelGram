@@ -44,7 +44,7 @@ jobs:
           python3 build-system/Make/Make.py \
             --cacheDir="$HOME/telegram-bazel-cache" \
             build \
-            --configurationPath="$HOME/cfg/config.json" \
+            --configurationPath=build-system/template_minimal_development_configuration.json \
             --codesigningInformationPath=build-system/fake-codesigning \
             --buildNumber=${{ github.run_number }} \
             --configuration=release_arm64
