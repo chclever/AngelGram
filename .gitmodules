@@ -1,10 +1,10 @@
 
 [submodule "build-system/bazel-rules/rules_apple"]
 	path = build-system/bazel-rules/rules_apple
-url=https://github.com/ali-fareed/rules_apple.git
+	url = https://github.com/ali-fareed/rules_apple.git
 [submodule "build-system/bazel-rules/rules_swift"]
 	path = build-system/bazel-rules/rules_swift
-url=https://github.com/bazelbuild/rules_swift.git
+	url = https://github.com/bazelbuild/rules_swift.git
 [submodule "build-system/bazel-rules/apple_support"]
 	path = build-system/bazel-rules/apple_support
 	url = https://github.com/bazelbuild/apple_support.git
@@ -41,3 +41,6 @@ url=../tgcalls.git
 [submodule "third-party/tinylid/tinylid"]
 	path = third-party/tinylid/tinylid
 	url = https://github.com/dkaraush/tinylid.git
+[submodule "third-party/wallet-engine/wallet-engine"]
+	path = third-party/wallet-engine/wallet-engine
+	url = https://github.com/i582/wallet-engine.git
