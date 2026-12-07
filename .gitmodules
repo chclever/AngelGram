@@ -41,6 +41,3 @@
 [submodule "third-party/tinylid/tinylid"]
 	path = third-party/tinylid/tinylid
 	url = https://github.com/dkaraush/tinylid.git
-[submodule "third-party/wallet-engine/wallet-engine"]
-	path = third-party/wallet-engine/wallet-engine
-	url = https://github.com/i582/wallet-engine.git
