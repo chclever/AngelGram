@@ -4,7 +4,6 @@ swift_library(
     name = "Swift2D",
     module_name = "Swift2D",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-suppress-warnings",

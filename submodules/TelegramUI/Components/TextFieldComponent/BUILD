@@ -4,7 +4,6 @@ swift_library(
     name = "TextFieldComponent",
     module_name = "TextFieldComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

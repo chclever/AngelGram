@@ -2,25 +2,9 @@
 load("@rules_cc//cc:cc_library.bzl", "cc_library")
 
 generated_headers = [
-    "vcs_version.h",
 ]
 
 headers = [
-    "compat/msvc/stdatomic.h",
-    "compat/gcc/stdatomic.h",
-    "compat/getopt.h",
-    "common/dump.h",
-    "common/frame.h",
-    "common/bitdepth.h",
-    "common/attributes.h",
-    "common/validate.h",
-    "common/intops.h",
-    "dav1d/picture.h",
-    "dav1d/version.h",
-    "dav1d/data.h",
-    "dav1d/headers.h",
-    "dav1d/common.h",
-    "dav1d/dav1d.h",
 ]
 
 libs = [
@@ -124,12 +108,6 @@ cc_library(
 # The same library under the include path WebRTC's own dav1d decoder uses
 # ("third_party/dav1d/libdav1d/include/dav1d/dav1d.h"), so its source builds unpatched.
 dav1d_api_headers = [
-    "picture.h",
-    "version.h",
-    "data.h",
-    "headers.h",
-    "common.h",
-    "dav1d.h",
 ]
 
 genrule(

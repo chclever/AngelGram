@@ -4,7 +4,6 @@ swift_library(
     name = "MessageQuoteComponent",
     module_name = "MessageQuoteComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

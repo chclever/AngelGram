@@ -4,7 +4,6 @@ swift_library(
     name = "PeerMessagesMediaPlaylist",
     module_name = "PeerMessagesMediaPlaylist",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

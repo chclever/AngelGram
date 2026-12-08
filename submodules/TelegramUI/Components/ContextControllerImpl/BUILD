@@ -6,7 +6,6 @@ swift_library(
     name = "ContextControllerImpl",
     module_name = "ContextControllerImpl",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -49,7 +48,6 @@ swift_library(
     name = "ContextControllerImplTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ContextControllerImpl",

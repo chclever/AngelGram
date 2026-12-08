@@ -4,7 +4,6 @@ swift_library(
     name = "LegacyChatHeaderPanelComponent",
     module_name = "LegacyChatHeaderPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "PaymentMethodUI",
     module_name = "PaymentMethodUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

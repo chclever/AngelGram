@@ -4,7 +4,6 @@ swift_library(
     name = "MultiScaleTextNode",
     module_name = "MultiScaleTextNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

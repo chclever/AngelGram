@@ -51,7 +51,6 @@ swift_library(
     name = "CallScreen",
     module_name = "CallScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

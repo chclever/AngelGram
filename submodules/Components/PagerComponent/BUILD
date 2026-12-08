@@ -4,7 +4,6 @@ swift_library(
     name = "PagerComponent",
     module_name = "PagerComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

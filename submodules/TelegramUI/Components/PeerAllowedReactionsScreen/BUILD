@@ -6,7 +6,6 @@ swift_library(
     name = "PeerAllowedReactionsScreen",
     module_name = "PeerAllowedReactionsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -49,7 +48,6 @@ swift_library(
     name = "PeerAllowedReactionsScreenTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":PeerAllowedReactionsScreen",

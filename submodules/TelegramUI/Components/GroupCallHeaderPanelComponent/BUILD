@@ -4,7 +4,6 @@ swift_library(
     name = "GroupCallHeaderPanelComponent",
     module_name = "GroupCallHeaderPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

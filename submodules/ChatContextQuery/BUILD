@@ -4,7 +4,6 @@ swift_library(
     name = "ChatContextQuery",
     module_name = "ChatContextQuery",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

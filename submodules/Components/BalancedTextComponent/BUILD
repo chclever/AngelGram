@@ -4,7 +4,6 @@ swift_library(
     name = "BalancedTextComponent",
     module_name = "BalancedTextComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

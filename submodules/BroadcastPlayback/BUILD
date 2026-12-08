@@ -4,7 +4,6 @@ swift_library(
     name = "BroadcastPlayback",
     module_name = "BroadcastPlayback",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -23,7 +22,6 @@ swift_library(
     module_name = "BroadcastPlaybackTestSupport",
     testonly = True,
     srcs = glob([
-        "TestSupport/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -43,7 +41,6 @@ swift_test(
     # About 75 s alone (the lab), past the default 300 s beside other tests.
     size = "large",
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "PhotoResources",
     module_name = "PhotoResources",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

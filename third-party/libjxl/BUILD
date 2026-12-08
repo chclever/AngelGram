@@ -3,20 +3,6 @@ load("@rules_cc//cc:cc_library.bzl", "cc_library")
 load("@rules_cc//cc:objc_library.bzl", "objc_library")
 
 headers = [
-    "jxl/codestream_header.h",
-    "jxl/cms_interface.h",
-    "jxl/color_encoding.h",
-    "jxl/decode_cxx.h",
-    "jxl/decode.h",
-    "jxl/encode_cxx.h",
-    "jxl/encode.h",
-    "jxl/jxl_export.h",
-    "jxl/jxl_threads_export.h",
-    "jxl/memory_manager.h",
-    "jxl/parallel_runner.h",
-    "jxl/stats.h",
-    "jxl/types.h",
-    "jxl/version.h",
 ]
 
 libs = [

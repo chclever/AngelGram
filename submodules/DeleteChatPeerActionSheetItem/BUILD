@@ -4,7 +4,6 @@ swift_library(
     name = "DeleteChatPeerActionSheetItem",
     module_name = "DeleteChatPeerActionSheetItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "GlassBarButtonComponent",
     module_name = "GlassBarButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

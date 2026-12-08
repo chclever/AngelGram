@@ -6,12 +6,8 @@ objc_library(
     module_name = "MozjpegBinding",
     enable_modules = True,
     srcs = glob([
-        "Sources/**/*.m",
-        "Sources/**/*.mm",
-        "Sources/**/*.h",
     ], allow_empty=True),
     hdrs = glob([
-        "Public/**/*.h",
     ]),
     includes = [
         "Public",

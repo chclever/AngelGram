@@ -6,7 +6,6 @@ swift_library(
     name = "MediaPreuploadRegistry",
     module_name = "MediaPreuploadRegistry",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -23,7 +22,6 @@ swift_library(
     name = "MediaPreuploadRegistryTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":MediaPreuploadRegistry",

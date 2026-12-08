@@ -51,7 +51,6 @@ swift_library(
     name = "VoiceChatActionButton",
     module_name = "VoiceChatActionButton",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

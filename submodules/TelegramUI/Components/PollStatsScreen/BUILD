@@ -4,7 +4,6 @@ swift_library(
     name = "PollStatsScreen",
     module_name = "PollStatsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

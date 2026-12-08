@@ -4,7 +4,6 @@ swift_library(
     name = "ChatSideTopicsPanel",
     module_name = "ChatSideTopicsPanel",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

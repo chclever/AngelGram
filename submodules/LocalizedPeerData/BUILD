@@ -4,7 +4,6 @@ swift_library(
     name = "LocalizedPeerData",
     module_name = "LocalizedPeerData",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

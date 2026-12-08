@@ -4,7 +4,6 @@ swift_library(
     name = "AnimatedNavigationStripeNode",
     module_name = "AnimatedNavigationStripeNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "TelegramUIPreferences",
     module_name = "TelegramUIPreferences",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

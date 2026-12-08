@@ -6,7 +6,6 @@ swift_library(
     name = "ShareItems",
     module_name = "ShareItems",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -33,7 +32,6 @@ swift_library(
     name = "ShareItemsTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ShareItems",

@@ -4,7 +4,6 @@ swift_library(
     name = "OwnershipTransferController",
     module_name = "OwnershipTransferController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "AsyncListComponent",
     module_name = "AsyncListComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

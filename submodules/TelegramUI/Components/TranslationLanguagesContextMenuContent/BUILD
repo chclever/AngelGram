@@ -4,7 +4,6 @@ swift_library(
     name = "TranslationLanguagesContextMenuContent",
     module_name = "TranslationLanguagesContextMenuContent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

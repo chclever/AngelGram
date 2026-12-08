@@ -52,15 +52,6 @@ wamr_copts = [
 cc_library(
     name = "wamr",
     srcs = glob([
-        "core/iwasm/common/*.c",
-        "core/iwasm/libraries/libc-wasi/*.c",
-        "core/iwasm/libraries/libc-wasi/sandboxed-system-primitives/src/*.c",
-        "core/shared/mem-alloc/*.c",
-        "core/shared/mem-alloc/ems/*.c",
-        "core/shared/utils/*.c",
-        "core/shared/platform/common/posix/*.c",
-        "core/shared/platform/common/libc-util/*.c",
-        "core/shared/platform/common/memory/*.c",
     ]) + [
         "core/iwasm/interpreter/wasm_interp_fast.c",
         "core/iwasm/interpreter/wasm_loader.c",

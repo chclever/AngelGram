@@ -4,7 +4,6 @@ swift_library(
     name = "StickerResources",
     module_name = "StickerResources",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

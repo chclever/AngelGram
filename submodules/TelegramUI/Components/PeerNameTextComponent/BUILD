@@ -4,7 +4,6 @@ swift_library(
     name = "PeerNameTextComponent",
     module_name = "PeerNameTextComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

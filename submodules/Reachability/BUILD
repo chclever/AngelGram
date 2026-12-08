@@ -4,7 +4,6 @@ swift_library(
     name = "Reachability",
     module_name = "Reachability",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

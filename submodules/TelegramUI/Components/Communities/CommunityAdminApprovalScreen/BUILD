@@ -4,7 +4,6 @@ swift_library(
     name = "CommunityAdminApprovalScreen",
     module_name = "CommunityAdminApprovalScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

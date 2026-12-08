@@ -4,7 +4,6 @@ swift_library(
     name = "RichTextButtonIcons",
     module_name = "RichTextButtonIcons",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

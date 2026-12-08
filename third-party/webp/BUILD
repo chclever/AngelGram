@@ -3,9 +3,6 @@ load("@rules_cc//cc:cc_library.bzl", "cc_library")
 load("@rules_cc//cc:objc_library.bzl", "objc_library")
 
 headers = [
-    "decode.h",
-    "encode.h",
-    "types.h",
 ]
 
 libs = [

@@ -4,7 +4,6 @@ swift_library(
     name = "MediaAssetsContext",
     module_name = "MediaAssetsContext",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

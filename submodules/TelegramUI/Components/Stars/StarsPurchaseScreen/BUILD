@@ -4,7 +4,6 @@ swift_library(
     name = "StarsPurchaseScreen",
     module_name = "StarsPurchaseScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

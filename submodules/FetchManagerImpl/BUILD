@@ -4,7 +4,6 @@ swift_library(
     name = "FetchManagerImpl",
     module_name = "FetchManagerImpl",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

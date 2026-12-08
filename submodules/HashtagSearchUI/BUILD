@@ -4,7 +4,6 @@ swift_library(
     name = "HashtagSearchUI",
     module_name = "HashtagSearchUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

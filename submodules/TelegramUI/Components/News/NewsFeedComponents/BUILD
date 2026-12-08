@@ -4,7 +4,6 @@ swift_library(
     name = "NewsFeedComponents",
     module_name = "NewsFeedComponents",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

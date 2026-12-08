@@ -27,7 +27,6 @@ swift_library(
     name = "WalletSendScreen",
     module_name = "WalletSendScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

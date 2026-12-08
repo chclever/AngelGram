@@ -4,7 +4,6 @@ swift_library(
     name = "QuickReactionSetupController",
     module_name = "QuickReactionSetupController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

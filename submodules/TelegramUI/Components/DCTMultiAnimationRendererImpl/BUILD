@@ -6,7 +6,6 @@ swift_library(
     name = "DCTMultiAnimationRendererImpl",
     module_name = "DCTMultiAnimationRendererImpl",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -26,7 +25,6 @@ swift_library(
     name = "DCTMultiAnimationRendererImplTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":DCTMultiAnimationRendererImpl",

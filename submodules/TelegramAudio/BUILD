@@ -6,7 +6,6 @@ swift_library(
     name = "TelegramAudio",
     module_name = "TelegramAudio",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -23,7 +22,6 @@ swift_library(
     name = "TelegramAudioTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ], exclude = [
         "Tests/Policy/**",
     ]),
@@ -61,7 +59,6 @@ swift_test(
         "Sources/ConcurrentAudioSessionSwitch.swift",
         "Sources/ManagedAudioSessionTypes.swift",
     ] + glob([
-        "Tests/Policy/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

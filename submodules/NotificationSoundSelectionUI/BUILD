@@ -4,7 +4,6 @@ swift_library(
     name = "NotificationSoundSelectionUI",
     module_name = "NotificationSoundSelectionUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

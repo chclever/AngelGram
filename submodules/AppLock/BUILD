@@ -4,7 +4,6 @@ swift_library(
     name = "AppLock",
     module_name = "AppLock",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

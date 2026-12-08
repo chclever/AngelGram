@@ -4,7 +4,6 @@ swift_library(
     name = "CloudData",
     module_name = "CloudData",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

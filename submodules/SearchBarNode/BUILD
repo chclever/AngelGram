@@ -6,7 +6,6 @@ swift_library(
     name = "SearchBarNode",
     module_name = "SearchBarNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -35,7 +34,6 @@ swift_library(
     name = "SearchBarNodeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":SearchBarNode",

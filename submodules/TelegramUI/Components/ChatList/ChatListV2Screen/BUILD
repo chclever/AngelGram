@@ -5,7 +5,6 @@ swift_library(
     name = "ChatListV2Screen",
     module_name = "ChatListV2Screen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

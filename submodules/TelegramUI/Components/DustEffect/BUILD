@@ -45,7 +45,6 @@ swift_library(
     name = "DustEffect",
     module_name = "DustEffect",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

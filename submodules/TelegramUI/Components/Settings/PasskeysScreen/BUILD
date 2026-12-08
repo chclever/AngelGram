@@ -4,7 +4,6 @@ swift_library(
     name = "PasskeysScreen",
     module_name = "PasskeysScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

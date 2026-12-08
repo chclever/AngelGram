@@ -6,7 +6,6 @@ swift_library(
     name = "GlassBackgroundComponent",
     module_name = "GlassBackgroundComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,7 +27,6 @@ swift_library(
     name = "GlassBackgroundComponentTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":GlassBackgroundComponent",

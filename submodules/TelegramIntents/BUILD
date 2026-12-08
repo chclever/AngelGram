@@ -4,7 +4,6 @@ swift_library(
     name = "TelegramIntents",
     module_name = "TelegramIntents",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

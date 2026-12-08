@@ -4,7 +4,6 @@ swift_library(
     name = "SolidRoundedButtonComponent",
     module_name = "SolidRoundedButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

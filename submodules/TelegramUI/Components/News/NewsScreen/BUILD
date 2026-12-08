@@ -4,7 +4,6 @@ swift_library(
     name = "NewsScreen",
     module_name = "NewsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

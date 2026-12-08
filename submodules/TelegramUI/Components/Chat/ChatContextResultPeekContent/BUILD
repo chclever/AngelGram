@@ -4,7 +4,6 @@ swift_library(
     name = "ChatContextResultPeekContent",
     module_name = "ChatContextResultPeekContent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

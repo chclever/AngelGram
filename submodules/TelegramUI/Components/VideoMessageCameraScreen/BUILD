@@ -6,7 +6,6 @@ swift_library(
     name = "VideoMessageCameraScreen",
     module_name = "VideoMessageCameraScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -56,7 +55,6 @@ swift_library(
     name = "VideoMessageCameraScreenTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":VideoMessageCameraScreen",

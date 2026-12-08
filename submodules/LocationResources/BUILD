@@ -4,7 +4,6 @@ swift_library(
     name = "LocationResources",
     module_name = "LocationResources",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

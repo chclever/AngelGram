@@ -6,7 +6,6 @@ swift_library(
     name = "TextProcessingScreen",
     module_name = "TextProcessingScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -62,7 +61,6 @@ swift_library(
     name = "TextProcessingScreenTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":TextProcessingScreen",

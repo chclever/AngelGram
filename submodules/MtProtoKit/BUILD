@@ -6,14 +6,11 @@ objc_library(
     enable_modules = True,
     module_name = "MtProtoKit",
     srcs = glob([
-        "Sources/**/*.m",
-        "Sources/**/*.h",
     ]),
     copts = [
         "-Werror",
     ],
     hdrs = glob([
-        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",
@@ -44,7 +41,6 @@ objc_library(
     name = "MtProtoKitPrivateHeaders",
     testonly = True,
     hdrs = glob([
-        "Sources/**/*.h",
     ]),
     includes = [
         "Sources",
@@ -58,8 +54,6 @@ objc_library(
     name = "MtProtoKitTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.m",
-        "Tests/**/*.h",
     ]),
     deps = [
         ":MtProtoKit",

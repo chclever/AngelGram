@@ -6,7 +6,6 @@ swift_library(
     name = "WalletContext",
     module_name = "WalletContext",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

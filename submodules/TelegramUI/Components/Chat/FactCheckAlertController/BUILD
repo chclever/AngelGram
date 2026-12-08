@@ -4,7 +4,6 @@ swift_library(
     name = "FactCheckAlertController",
     module_name = "FactCheckAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

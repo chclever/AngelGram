@@ -4,7 +4,6 @@ swift_library(
     name = "ChatBotInfoItem",
     module_name = "ChatBotInfoItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

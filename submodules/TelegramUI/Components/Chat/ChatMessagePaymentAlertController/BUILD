@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessagePaymentAlertController",
     module_name = "ChatMessagePaymentAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

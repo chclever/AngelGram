@@ -6,7 +6,6 @@ swift_library(
     name = "ChatMessageTextBubbleContentNode",
     module_name = "ChatMessageTextBubbleContentNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -52,7 +51,6 @@ swift_library(
     name = "ChatMessageTextBubbleContentNodeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatMessageTextBubbleContentNode",

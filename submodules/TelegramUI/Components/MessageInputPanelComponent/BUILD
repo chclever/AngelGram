@@ -4,7 +4,6 @@ swift_library(
     name = "MessageInputPanelComponent",
     module_name = "MessageInputPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

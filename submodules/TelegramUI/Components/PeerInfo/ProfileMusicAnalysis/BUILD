@@ -9,7 +9,6 @@ swift_library(
     name = "ProfileMusicAnalysis",
     module_name = "ProfileMusicAnalysis",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-O",
@@ -27,7 +26,6 @@ swift_library(
     name = "ProfileMusicAnalysisTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ProfileMusicAnalysis",

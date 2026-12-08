@@ -6,7 +6,6 @@ swift_library(
     name = "ChatTitleView",
     module_name = "ChatTitleView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -46,7 +45,6 @@ swift_library(
     name = "ChatTitleViewTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatTitleView",

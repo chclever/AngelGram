@@ -4,7 +4,6 @@ swift_library(
     name = "ProfileLevelInfoScreen",
     module_name = "ProfileLevelInfoScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

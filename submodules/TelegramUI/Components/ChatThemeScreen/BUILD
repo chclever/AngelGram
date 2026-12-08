@@ -4,7 +4,6 @@ swift_library(
     name = "ChatThemeScreen",
     module_name = "ChatThemeScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

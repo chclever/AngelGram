@@ -4,7 +4,6 @@ swift_library(
     name = "AudioBlob",
     module_name = "AudioBlob",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

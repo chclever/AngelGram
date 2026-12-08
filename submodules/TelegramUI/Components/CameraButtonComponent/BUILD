@@ -4,7 +4,6 @@ swift_library(
     name = "CameraButtonComponent",
     module_name = "CameraButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

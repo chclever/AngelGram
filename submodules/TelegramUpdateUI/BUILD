@@ -4,7 +4,6 @@ swift_library(
     name = "TelegramUpdateUI",
     module_name = "TelegramUpdateUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

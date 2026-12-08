@@ -4,7 +4,6 @@ swift_library(
     name = "InviteLinksUI",
     module_name = "InviteLinksUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

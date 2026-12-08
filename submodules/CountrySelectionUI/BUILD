@@ -4,7 +4,6 @@ swift_library(
     name = "CountrySelectionUI",
     module_name = "CountrySelectionUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

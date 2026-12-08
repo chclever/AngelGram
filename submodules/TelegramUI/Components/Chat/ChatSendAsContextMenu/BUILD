@@ -4,7 +4,6 @@ swift_library(
     name = "ChatSendAsContextMenu",
     module_name = "ChatSendAsContextMenu",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

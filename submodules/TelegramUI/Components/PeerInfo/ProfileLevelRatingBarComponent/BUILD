@@ -4,7 +4,6 @@ swift_library(
     name = "ProfileLevelRatingBarComponent",
     module_name = "ProfileLevelRatingBarComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

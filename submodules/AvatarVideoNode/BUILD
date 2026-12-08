@@ -4,7 +4,6 @@ swift_library(
     name = "AvatarVideoNode",
     module_name = "AvatarVideoNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

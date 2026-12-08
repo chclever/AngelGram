@@ -4,7 +4,6 @@ swift_library(
     name = "SavedMessagesScreen",
     module_name = "SavedMessagesScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

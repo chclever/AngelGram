@@ -4,7 +4,6 @@ swift_library(
     name = "EntityKeyboardGifContent",
     module_name = "EntityKeyboardGifContent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

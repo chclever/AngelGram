@@ -4,7 +4,6 @@ swift_library(
     name = "TabSelectionRecognizer",
     module_name = "TabSelectionRecognizer",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

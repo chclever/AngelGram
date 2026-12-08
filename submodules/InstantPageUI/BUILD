@@ -6,7 +6,6 @@ swift_library(
     name = "InstantPageUI",
     module_name = "InstantPageUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -55,7 +54,6 @@ swift_library(
     name = "InstantPageUITestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":InstantPageUI",

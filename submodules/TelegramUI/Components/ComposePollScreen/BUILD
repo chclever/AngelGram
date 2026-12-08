@@ -4,7 +4,6 @@ swift_library(
     name = "ComposePollScreen",
     module_name = "ComposePollScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

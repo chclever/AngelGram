@@ -6,7 +6,6 @@ swift_library(
     name = "AttachmentUI",
     module_name = "AttachmentUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -57,7 +56,6 @@ swift_library(
     name = "AttachmentUITestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":AttachmentUI",

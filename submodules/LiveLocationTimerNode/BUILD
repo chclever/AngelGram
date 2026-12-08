@@ -4,7 +4,6 @@ swift_library(
     name = "LiveLocationTimerNode",
     module_name = "LiveLocationTimerNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

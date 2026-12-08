@@ -4,7 +4,6 @@ swift_library(
     name = "EmptyStateIndicatorComponent",
     module_name = "EmptyStateIndicatorComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

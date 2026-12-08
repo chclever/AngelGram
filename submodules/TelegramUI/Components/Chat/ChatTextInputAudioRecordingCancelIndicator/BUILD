@@ -4,7 +4,6 @@ swift_library(
     name = "ChatTextInputAudioRecordingCancelIndicator",
     module_name = "ChatTextInputAudioRecordingCancelIndicator",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

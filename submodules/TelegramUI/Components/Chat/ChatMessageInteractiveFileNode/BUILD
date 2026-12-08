@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageInteractiveFileNode",
     module_name = "ChatMessageInteractiveFileNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

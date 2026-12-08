@@ -6,7 +6,6 @@ swift_library(
     name = "ShareScreen",
     module_name = "ShareScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

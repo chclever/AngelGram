@@ -52,7 +52,6 @@ swift_library(
     name = "DrawingUI",
     module_name = "DrawingUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

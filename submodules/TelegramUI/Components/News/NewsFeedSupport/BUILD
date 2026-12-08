@@ -6,7 +6,6 @@ swift_library(
     name = "NewsFeedSupport",
     module_name = "NewsFeedSupport",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -23,7 +22,6 @@ swift_library(
     name = "NewsFeedSupportTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":NewsFeedSupport",

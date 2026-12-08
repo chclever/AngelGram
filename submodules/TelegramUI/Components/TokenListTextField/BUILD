@@ -4,7 +4,6 @@ swift_library(
     name = "TokenListTextField",
     module_name = "TokenListTextField",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

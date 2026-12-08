@@ -4,7 +4,6 @@ swift_library(
     name = "ContentReportScreen",
     module_name = "ContentReportScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

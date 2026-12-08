@@ -4,7 +4,6 @@ swift_library(
     name = "ChatEntityKeyboardInputNode",
     module_name = "ChatEntityKeyboardInputNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

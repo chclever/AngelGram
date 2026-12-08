@@ -4,7 +4,6 @@ swift_library(
     name = "SinglePhoneInputNode",
     module_name = "SinglePhoneInputNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

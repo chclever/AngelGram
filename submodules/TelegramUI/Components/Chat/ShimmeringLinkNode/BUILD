@@ -4,7 +4,6 @@ swift_library(
     name = "ShimmeringLinkNode",
     module_name = "ShimmeringLinkNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

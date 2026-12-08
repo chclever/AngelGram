@@ -4,7 +4,6 @@ swift_library(
     name = "ListItemSwipeOptionContainer",
     module_name = "ListItemSwipeOptionContainer",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

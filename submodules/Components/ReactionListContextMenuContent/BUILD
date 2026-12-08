@@ -4,7 +4,6 @@ swift_library(
     name = "ReactionListContextMenuContent",
     module_name = "ReactionListContextMenuContent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

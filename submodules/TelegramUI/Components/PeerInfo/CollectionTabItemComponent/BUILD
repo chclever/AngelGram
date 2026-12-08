@@ -4,7 +4,6 @@ swift_library(
     name = "CollectionTabItemComponent",
     module_name = "CollectionTabItemComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

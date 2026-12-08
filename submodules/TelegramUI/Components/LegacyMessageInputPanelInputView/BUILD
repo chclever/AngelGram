@@ -4,7 +4,6 @@ swift_library(
     name = "LegacyMessageInputPanelInputView",
     module_name = "LegacyMessageInputPanelInputView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

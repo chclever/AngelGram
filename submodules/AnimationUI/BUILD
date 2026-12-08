@@ -4,7 +4,6 @@ swift_library(
     name = "AnimationUI",
     module_name = "AnimationUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

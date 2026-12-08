@@ -4,7 +4,6 @@ swift_library(
     name = "BadgeComponent",
     module_name = "BadgeComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

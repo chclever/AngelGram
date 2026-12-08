@@ -4,7 +4,6 @@ swift_library(
     name = "EmojiGameStakeScreen",
     module_name = "EmojiGameStakeScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

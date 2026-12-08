@@ -4,7 +4,6 @@ swift_library(
     name = "QuickShareScreen",
     module_name = "QuickShareScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

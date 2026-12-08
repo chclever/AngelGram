@@ -6,7 +6,6 @@ swift_library(
     name = "ChatMessageItemCommon",
     module_name = "ChatMessageItemCommon",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,7 +24,6 @@ swift_library(
     name = "ChatMessageItemCommonTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatMessageItemCommon",

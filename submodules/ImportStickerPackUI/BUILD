@@ -4,7 +4,6 @@ swift_library(
     name = "ImportStickerPackUI",
     module_name = "ImportStickerPackUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

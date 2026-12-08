@@ -4,7 +4,6 @@ swift_library(
     name = "DirectMediaImageCache",
     module_name = "DirectMediaImageCache",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

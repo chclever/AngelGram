@@ -6,7 +6,6 @@ swift_library(
     name = "GalleryUI",
     module_name = "GalleryUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -88,7 +87,6 @@ swift_library(
     name = "GalleryUITestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":GalleryUI",

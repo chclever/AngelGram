@@ -4,7 +4,6 @@ swift_library(
     name = "CodeInputView",
     module_name = "CodeInputView",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

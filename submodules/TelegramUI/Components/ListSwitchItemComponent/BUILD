@@ -4,7 +4,6 @@ swift_library(
     name = "ListSwitchItemComponent",
     module_name = "ListSwitchItemComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

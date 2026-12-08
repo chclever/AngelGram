@@ -6,7 +6,6 @@ swift_library(
     name = "InteractiveTextComponent",
     module_name = "InteractiveTextComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -34,7 +33,6 @@ swift_library(
     name = "InteractiveTextComponentTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":InteractiveTextComponent",

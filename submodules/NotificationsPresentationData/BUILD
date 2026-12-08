@@ -4,7 +4,6 @@ swift_library(
     name = "NotificationsPresentationData",
     module_name = "NotificationsPresentationData",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

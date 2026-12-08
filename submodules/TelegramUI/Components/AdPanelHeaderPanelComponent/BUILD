@@ -4,7 +4,6 @@ swift_library(
     name = "AdPanelHeaderPanelComponent",
     module_name = "AdPanelHeaderPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

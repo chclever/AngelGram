@@ -6,7 +6,6 @@ swift_library(
     name = "ContactListUI",
     module_name = "ContactListUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -64,7 +63,6 @@ swift_library(
     name = "ContactListUITestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ContactListUI",

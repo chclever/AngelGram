@@ -6,11 +6,8 @@ objc_library(
     enable_modules = True,
     module_name = "ShareItemsImpl",
     srcs = glob([
-        "Sources/**/*.m",
-        "Sources/**/*.h",
     ], allow_empty=True),
     hdrs = glob([
-        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

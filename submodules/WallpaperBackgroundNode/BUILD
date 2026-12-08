@@ -44,7 +44,6 @@ swift_library(
     name = "WallpaperBackgroundNode",
     module_name = "WallpaperBackgroundNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

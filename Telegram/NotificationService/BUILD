@@ -6,7 +6,6 @@ swift_library(
     name = "NotificationServiceExtensionLib",
     module_name = "NotificationServiceExtensionLib",
     srcs = glob([
-        "Sources/*.swift",
     ]),
     deps = [
         "//submodules/Postbox:Postbox",
@@ -37,7 +36,6 @@ swift_library(
     name = "NotificationServiceTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":NotificationServiceExtensionLib",

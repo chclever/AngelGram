@@ -4,7 +4,6 @@ swift_library(
     name = "StoryQualityUpgradeSheetScreen",
     module_name = "StoryQualityUpgradeSheetScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

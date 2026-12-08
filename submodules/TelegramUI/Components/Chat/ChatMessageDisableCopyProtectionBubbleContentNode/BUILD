@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageDisableCopyProtectionBubbleContentNode",
     module_name = "ChatMessageDisableCopyProtectionBubbleContentNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

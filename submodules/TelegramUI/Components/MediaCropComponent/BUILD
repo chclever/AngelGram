@@ -6,7 +6,6 @@ swift_library(
     name = "MediaCropComponent",
     module_name = "MediaCropComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -26,7 +25,6 @@ swift_library(
     name = "MediaCropComponentTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

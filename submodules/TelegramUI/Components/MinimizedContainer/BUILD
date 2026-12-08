@@ -4,7 +4,6 @@ swift_library(
     name = "MinimizedContainer",
     module_name = "MinimizedContainer",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

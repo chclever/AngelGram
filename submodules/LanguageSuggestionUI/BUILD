@@ -4,7 +4,6 @@ swift_library(
     name = "LanguageSuggestionUI",
     module_name = "LanguageSuggestionUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

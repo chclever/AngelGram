@@ -4,7 +4,6 @@ swift_library(
     name = "SuggestedPostApproveAlert",
     module_name = "SuggestedPostApproveAlert",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

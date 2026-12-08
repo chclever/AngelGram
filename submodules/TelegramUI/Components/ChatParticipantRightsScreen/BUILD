@@ -4,7 +4,6 @@ swift_library(
     name = "ChatParticipantRightsScreen",
     module_name = "ChatParticipantRightsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

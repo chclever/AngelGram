@@ -4,7 +4,6 @@ swift_library(
     name = "DynamicCornerRadiusView",
     module_name = "DynamicCornerRadiusView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

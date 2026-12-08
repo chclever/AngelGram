@@ -4,7 +4,6 @@ swift_library(
     name = "MessageInlineBlockBackgroundView",
     module_name = "MessageInlineBlockBackgroundView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -24,8 +24,6 @@ filegroup(
 filegroup(
     name = "TDShimModelSources",
     srcs = glob([
-        "Packages/TDShim/Sources/TDShim/Generated/Models/*.swift",
-        "Packages/TDShim/Sources/TDShim/Generated/Supporting/*.swift",
         "Packages/TDShim/Sources/TDShim/Generated/API/TdClient.swift",
     ], allow_empty = True),
     visibility = ["//Tests/WatchAppModel:__pkg__"],

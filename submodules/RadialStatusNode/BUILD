@@ -4,7 +4,6 @@ swift_library(
     name = "RadialStatusNode",
     module_name = "RadialStatusNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

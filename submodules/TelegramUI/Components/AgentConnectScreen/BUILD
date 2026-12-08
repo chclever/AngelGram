@@ -4,7 +4,6 @@ swift_library(
     name = "AgentConnectScreen",
     module_name = "AgentConnectScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

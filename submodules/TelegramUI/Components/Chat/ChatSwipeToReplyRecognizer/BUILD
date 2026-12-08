@@ -4,7 +4,6 @@ swift_library(
     name = "ChatSwipeToReplyRecognizer",
     module_name = "ChatSwipeToReplyRecognizer",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "MetalImageView",
     module_name = "MetalImageView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

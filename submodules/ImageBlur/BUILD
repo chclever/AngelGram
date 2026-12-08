@@ -4,7 +4,6 @@ swift_library(
     name = "ImageBlur",
     module_name = "ImageBlur",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

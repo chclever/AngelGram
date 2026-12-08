@@ -46,7 +46,6 @@ swift_library(
     name = "MediaEditor",
     module_name = "MediaEditor",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -94,7 +93,6 @@ apple_resource_group(
 apple_resource_group(
     name = "MediaEditorSourcesTestResources",
     structured_resources = glob([
-        "Sources/**/*.swift",
     ]),
 )
 
@@ -103,7 +101,6 @@ swift_library(
     module_name = "MediaEditorExportTestSupport",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ], exclude = [
         "Tests/FixtureGenerator/**",
         "Tests/MediaEditorExportTests.swift",
@@ -180,7 +177,6 @@ swift_library(
     name = "MediaEditorExportHarnessLib",
     testonly = True,
     srcs = glob([
-        "Harness/**/*.swift",
     ]),
     deps = [
         ":MediaEditorExportTestSupport",

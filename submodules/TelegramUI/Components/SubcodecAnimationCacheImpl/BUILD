@@ -4,7 +4,6 @@ swift_library(
     name = "SubcodecAnimationCacheImpl",
     module_name = "SubcodecAnimationCacheImpl",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

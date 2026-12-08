@@ -4,7 +4,6 @@ swift_library(
     name = "RasterizedCompositionComponent",
     module_name = "RasterizedCompositionComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

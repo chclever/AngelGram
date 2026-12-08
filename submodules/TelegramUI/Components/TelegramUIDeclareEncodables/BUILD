@@ -4,7 +4,6 @@ swift_library(
     name = "TelegramUIDeclareEncodables",
     module_name = "TelegramUIDeclareEncodables",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "TimezoneSelectionScreen",
     module_name = "TimezoneSelectionScreen",
     srcs = glob([
-       "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

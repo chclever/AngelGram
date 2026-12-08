@@ -4,7 +4,6 @@ swift_library(
     name = "ItemListStickerPackItem",
     module_name = "ItemListStickerPackItem",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

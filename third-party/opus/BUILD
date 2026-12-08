@@ -3,11 +3,6 @@ load("@rules_cc//cc:cc_library.bzl", "cc_library")
 load("@rules_cc//cc:cc_test.bzl", "cc_test")
 
 headers = [
-    "opus.h",
-    "opus_defines.h",
-    "opus_multistream.h",
-    "opus_projection.h",
-    "opus_types.h",
 ]
 
 libs = [

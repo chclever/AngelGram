@@ -46,7 +46,6 @@ swift_library(
     name = "AnimationCompression",
     module_name = "AnimationCompression",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -68,13 +67,9 @@ objc_library(
     enable_modules = True,
     module_name = "DctHuffman",
     srcs = glob([
-        "DctHuffman/Sources/**/*.m",
-        "DctHuffman/Sources/**/*.mm",
-        "DctHuffman/Sources/**/*.h",
     ], allow_empty=True),
     copts = [],
     hdrs = glob([
-        "DctHuffman/PublicHeaders/**/*.h",
     ]),
     includes = [
         "DctHuffman/PublicHeaders",

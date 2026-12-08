@@ -11,8 +11,6 @@ SWIFT_FILE_COUNT = 44
 GENERATED_SWIFT = ["Generated/Api%d.swift" % index for index in range(SWIFT_FILE_COUNT)]
 
 GENERATED_TEST_SWIFT = [
-    "Generated/Tests/SchemaFixtures.swift",
-    "Generated/Tests/SchemaAccessorProbes.swift",
 ]
 
 genrule(
@@ -58,7 +56,6 @@ swift_library(
         "-warnings-as-errors",
     ],
     srcs = glob([
-        "Sources/*.swift",
     ]) + GENERATED_SWIFT,
     deps = [
         ":TelegramApiObjC",

@@ -4,7 +4,6 @@ swift_library(
     name = "AvatarEditorScreen",
     module_name = "AvatarEditorScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageSwipeToReplyNode",
     module_name = "ChatMessageSwipeToReplyNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

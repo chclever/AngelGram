@@ -4,7 +4,6 @@ swift_library(
     name = "ComponentDisplayAdapters",
     module_name = "ComponentDisplayAdapters",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

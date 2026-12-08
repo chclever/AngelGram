@@ -4,7 +4,6 @@ swift_library(
     name = "StoryLiveChatMessageComponent",
     module_name = "StoryLiveChatMessageComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "VideoChatMicButtonComponent",
     module_name = "VideoChatMicButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

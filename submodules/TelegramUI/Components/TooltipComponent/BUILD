@@ -4,7 +4,6 @@ swift_library(
     name = "TooltipComponent",
     module_name = "TooltipComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

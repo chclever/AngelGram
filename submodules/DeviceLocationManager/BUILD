@@ -4,7 +4,6 @@ swift_library(
     name = "DeviceLocationManager",
     module_name = "DeviceLocationManager",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

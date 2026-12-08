@@ -4,7 +4,6 @@ swift_library(
     name = "SpeechToTextSettingsScreen",
     module_name = "SpeechToTextSettingsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

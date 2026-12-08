@@ -4,7 +4,6 @@ swift_library(
     name = "PeerInfoStoryGridScreen",
     module_name = "PeerInfoStoryGridScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

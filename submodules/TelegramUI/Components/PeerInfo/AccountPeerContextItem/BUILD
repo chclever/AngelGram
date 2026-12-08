@@ -6,7 +6,6 @@ swift_library(
     name = "AccountPeerContextItem",
     module_name = "AccountPeerContextItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -33,7 +32,6 @@ swift_library(
     name = "AccountPeerContextItemTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":AccountPeerContextItem",

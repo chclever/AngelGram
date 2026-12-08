@@ -4,7 +4,6 @@ swift_library(
     name = "MediaPlaybackHeaderPanelComponent",
     module_name = "MediaPlaybackHeaderPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

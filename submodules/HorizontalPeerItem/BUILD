@@ -4,7 +4,6 @@ swift_library(
     name = "HorizontalPeerItem",
     module_name = "HorizontalPeerItem",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

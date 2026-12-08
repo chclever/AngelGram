@@ -6,7 +6,6 @@ swift_library(
     name = "TabBarComponent",
     module_name = "TabBarComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -36,7 +35,6 @@ swift_library(
     name = "TabBarComponentTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":TabBarComponent",

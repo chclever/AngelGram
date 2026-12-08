@@ -6,7 +6,6 @@ swift_library(
     name = "ContactsPeerItem",
     module_name = "ContactsPeerItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -46,7 +45,6 @@ swift_library(
     name = "ContactsPeerItemTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ContactsPeerItem",

@@ -18,7 +18,6 @@ swift_library(
     name = "AnimatedStickerNode",
     module_name = "AnimatedStickerNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

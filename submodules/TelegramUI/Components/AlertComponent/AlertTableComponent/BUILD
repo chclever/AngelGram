@@ -4,7 +4,6 @@ swift_library(
     name = "AlertTableComponent",
     module_name = "AlertTableComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

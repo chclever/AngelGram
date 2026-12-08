@@ -4,7 +4,6 @@ swift_library(
     name = "BirthdayPickerScreen",
     module_name = "BirthdayPickerScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

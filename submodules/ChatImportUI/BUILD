@@ -4,7 +4,6 @@ swift_library(
     name = "ChatImportUI",
     module_name = "ChatImportUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "SectionHeaderItem",
     module_name = "SectionHeaderItem",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

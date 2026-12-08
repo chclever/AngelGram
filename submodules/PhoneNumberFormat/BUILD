@@ -4,7 +4,6 @@ swift_library(
     name = "PhoneNumberFormat",
     module_name = "PhoneNumberFormat",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

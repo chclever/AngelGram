@@ -4,7 +4,6 @@ swift_library(
     name = "PassportUI",
     module_name = "PassportUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "LegacyInstantVideoController",
     module_name = "LegacyInstantVideoController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "SliderContextItem",
     module_name = "SliderContextItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

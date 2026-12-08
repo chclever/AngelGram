@@ -4,7 +4,6 @@ swift_library(
     name = "MeshTransform",
     module_name = "MeshTransform",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

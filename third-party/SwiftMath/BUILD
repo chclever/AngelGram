@@ -4,7 +4,6 @@ swift_library(
     name = "SwiftMath",
     module_name = "SwiftMath",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "RangeSet",
     module_name = "RangeSet",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

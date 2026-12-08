@@ -4,7 +4,6 @@ swift_library(
     name = "ChatHistoryEntry",
     module_name = "ChatHistoryEntry",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

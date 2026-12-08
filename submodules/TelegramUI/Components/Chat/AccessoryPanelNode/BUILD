@@ -4,7 +4,6 @@ swift_library(
     name = "AccessoryPanelNode",
     module_name = "AccessoryPanelNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

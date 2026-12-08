@@ -4,7 +4,6 @@ swift_library(
     name = "VerifyAlertController",
     module_name = "VerifyAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

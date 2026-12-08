@@ -4,7 +4,6 @@ swift_library(
     name = "GenerateStickerPlaceholderImage",
     module_name = "GenerateStickerPlaceholderImage",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

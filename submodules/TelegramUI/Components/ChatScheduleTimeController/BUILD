@@ -4,7 +4,6 @@ swift_library(
     name = "ChatScheduleTimeController",
     module_name = "ChatScheduleTimeController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

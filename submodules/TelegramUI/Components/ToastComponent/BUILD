@@ -4,7 +4,6 @@ swift_library(
     name = "ToastComponent",
     module_name = "ToastComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

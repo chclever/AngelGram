@@ -4,7 +4,6 @@ swift_library(
     name = "TelegramBaseController",
     module_name = "TelegramBaseController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

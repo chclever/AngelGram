@@ -4,7 +4,6 @@ swift_library(
     name = "CommunityAddScreen",
     module_name = "CommunityAddScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

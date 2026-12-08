@@ -6,7 +6,6 @@ swift_library(
     name = "ListSectionHeaderNode",
     module_name = "ListSectionHeaderNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -26,7 +25,6 @@ swift_library(
     name = "ListSectionHeaderNodeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ListSectionHeaderNode",

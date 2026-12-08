@@ -4,7 +4,6 @@ swift_library(
     name = "NavigationSearchComponent",
     module_name = "NavigationSearchComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

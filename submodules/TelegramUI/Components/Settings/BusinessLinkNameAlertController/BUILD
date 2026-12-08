@@ -4,7 +4,6 @@ swift_library(
     name = "BusinessLinkNameAlertController",
     module_name = "BusinessLinkNameAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

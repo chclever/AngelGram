@@ -4,7 +4,6 @@ swift_library(
     name = "SegmentControlComponent",
     module_name = "SegmentControlComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

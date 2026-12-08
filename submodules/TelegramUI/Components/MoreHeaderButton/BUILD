@@ -4,7 +4,6 @@ swift_library(
     name = "MoreHeaderButton",
     module_name = "MoreHeaderButton",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

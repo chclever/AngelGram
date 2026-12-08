@@ -4,7 +4,6 @@ swift_library(
     name = "FileMediaResourceStatus",
     module_name = "FileMediaResourceStatus",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

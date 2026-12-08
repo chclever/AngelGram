@@ -4,7 +4,6 @@ swift_library(
     name = "PeerInfoAvatarListNode",
     module_name = "PeerInfoAvatarListNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

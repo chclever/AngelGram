@@ -6,7 +6,6 @@ swift_library(
     name = "ChatMediaSend",
     module_name = "ChatMediaSend",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -34,7 +33,6 @@ swift_library(
     name = "ChatMediaSendTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "ForumCreateTopicScreen",
     module_name = "ForumCreateTopicScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

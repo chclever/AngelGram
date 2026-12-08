@@ -6,7 +6,6 @@ swift_library(
     name = "UnsupportedContentPill",
     module_name = "UnsupportedContentPill",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,7 +27,6 @@ swift_library(
     name = "UnsupportedContentPillTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         "//submodules/TelegramUI/Components/StaticGlassBackground",

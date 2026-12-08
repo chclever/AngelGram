@@ -10,7 +10,6 @@ swift_library(
     name = "SparseItemGrid",
     module_name = "SparseItemGrid",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -37,7 +36,6 @@ swift_library(
     name = "SparseItemGridTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":SparseItemGrid",
@@ -53,7 +51,6 @@ swift_library(
     name = "SparseItemGridTestHostLib",
     testonly = True,
     srcs = glob([
-        "TestHost/*.swift",
     ]),
     deps = [
         ":SparseItemGrid",

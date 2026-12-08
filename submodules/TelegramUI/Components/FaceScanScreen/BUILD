@@ -4,7 +4,6 @@ swift_library(
     name = "FaceScanScreen",
     module_name = "FaceScanScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

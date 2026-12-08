@@ -4,7 +4,6 @@ swift_library(
     name = "ProxyServerPreviewScreen",
     module_name = "ProxyServerPreviewScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

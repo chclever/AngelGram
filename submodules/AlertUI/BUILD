@@ -4,7 +4,6 @@ swift_library(
     name = "AlertUI",
     module_name = "AlertUI",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

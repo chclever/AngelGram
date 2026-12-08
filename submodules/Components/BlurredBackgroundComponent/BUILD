@@ -4,7 +4,6 @@ swift_library(
     name = "BlurredBackgroundComponent",
     module_name = "BlurredBackgroundComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

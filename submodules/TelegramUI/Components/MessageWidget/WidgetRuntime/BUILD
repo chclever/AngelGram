@@ -103,12 +103,6 @@ genrule(
     testonly = True,
     srcs = ["Tests/IDL/test.webidl"],
     outs = [
-        "Generated/TestBindings.h",
-        "Generated/TestBindings.cpp",
-        "Generated/QuickJSTestBindings.h",
-        "Generated/QuickJSTestBindings.cpp",
-        "Generated/ValueAPITestBindings.h",
-        "Generated/ValueAPITestBindings.cpp",
     ],
     tools = ["//build-system/WidgetIDL"],
     cmd = " ".join([
@@ -163,12 +157,6 @@ genrule(
     name = "BindingsGenerated",
     srcs = ["IDL/dom.webidl", "IDL/html.webidl", "IDL/events.webidl", "IDL/hr-time.webidl", "IDL/window.webidl", "IDL/webidl.webidl", "IDL/telegram.webidl", "IDL/cssom.webidl", "IDL/cssom-properties.webidl", "IDL/cssom-view.webidl", "IDL/resize-observer.webidl", "IDL/intersection-observer.webidl", "IDL/inert.webidl", "IDL/storage.webidl", "IDL/builtins.webidl", "IDL/canvas.webidl", "IDL/web-animations.webidl", "IDL/css-animations.webidl"],
     outs = [
-        "Generated/Bindings.h",
-        "Generated/Bindings.cpp",
-        "Generated/QuickJSBindings.h",
-        "Generated/QuickJSBindings.cpp",
-        "Generated/ValueAPIBindings.h",
-        "Generated/ValueAPIBindings.cpp",
     ],
     tools = ["//build-system/WidgetIDL"],
     cmd = " ".join([
@@ -213,25 +201,10 @@ genrule(
 cc_library(
     name = "WidgetRuntime",
     srcs = glob([
-        "Sources/Animation/*.cpp",
-        "Sources/Canvas/*.cpp",
-        "Sources/DOM/*.cpp",
-        "Sources/Events/*.cpp",
-        "Sources/Host/*.cpp",
-        "Sources/Render/*.cpp",
         # The QuickJS backend's parts built with the runtime: Sources/Engine/Convert.h's definitions (over the
         # generated bindings) and the built-ins QuickJS lacks (Intl, over the host).
-        "Sources/Engine/QuickJS/Bindings/*.cpp",
-        "Sources/Engine/QuickJS/Intl/*.cpp",
     ]) + ["Generated/Bindings.cpp", "Generated/QuickJSBindings.cpp", "Generated/ValueAPIBindings.cpp"],
     hdrs = glob([
-        "Sources/Animation/*.h",
-        "Sources/Canvas/*.h",
-        "Sources/DOM/*.h",
-        "Sources/Events/*.h",
-        "Sources/Host/*.h",
-        "Sources/Render/*.h",
-        "Sources/Engine/QuickJS/Intl/*.h",
     ]) + ["Generated/Bindings.h", "Generated/QuickJSBindings.h", "Generated/ValueAPIBindings.h"],
     # The supported CSS properties (IDL/generate-css-properties.py), included by StyleDeclaration.cpp.
     # Profile 1's tables (IDL/generate-profile-tables.py), included by Profile.cpp.
@@ -867,13 +840,7 @@ filegroup(
     name = "ScanSources",
     testonly = True,
     srcs = glob([
-        "Sources/**/*.cpp",
-        "Sources/**/*.h",
     ]) + [
-        "Generated/Bindings.cpp",
-        "Generated/Bindings.h",
-        "Generated/QuickJSBindings.cpp",
-        "Generated/QuickJSBindings.h",
         "//third-party/gumbo:ScanSources",
         "//third-party/quickjs-ng:ScanSources",
         "//third-party/twidget:ScanSources",
@@ -900,8 +867,6 @@ filegroup(
     name = "WorkScanSources",
     testonly = True,
     srcs = glob([
-        "Sources/**/*.cpp",
-        "Sources/**/*.h",
     ]) + [
         "//submodules/TelegramUI/Components/MessageWidget/WidgetRuntimeIOS:ScanSources",
         "//third-party/quickjs-ng:ScanSources",

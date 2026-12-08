@@ -4,7 +4,6 @@ swift_library(
     name = "BalanceNeededScreen",
     module_name = "BalanceNeededScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

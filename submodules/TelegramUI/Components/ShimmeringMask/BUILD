@@ -4,7 +4,6 @@ swift_library(
     name = "ShimmeringMask",
     module_name = "ShimmeringMask",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

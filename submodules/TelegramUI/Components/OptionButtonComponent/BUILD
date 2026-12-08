@@ -4,7 +4,6 @@ swift_library(
     name = "OptionButtonComponent",
     module_name = "OptionButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

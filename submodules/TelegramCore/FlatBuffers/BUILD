@@ -4,7 +4,6 @@ swift_library(
     name = "FlatBuffers",
     module_name = "FlatBuffers",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-suppress-warnings",

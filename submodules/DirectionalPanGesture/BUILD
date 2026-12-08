@@ -4,7 +4,6 @@ swift_library(
     name = "DirectionalPanGesture",
     module_name = "DirectionalPanGesture",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

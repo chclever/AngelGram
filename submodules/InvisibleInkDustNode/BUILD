@@ -4,7 +4,6 @@ swift_library(
     name = "InvisibleInkDustNode",
     module_name = "InvisibleInkDustNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

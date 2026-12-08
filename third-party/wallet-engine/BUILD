@@ -186,8 +186,6 @@ genrule(
     name = "wallet_engine_swift_bindings",
     srcs = _WALLET_ENGINE_METADATA_INPUTS,
     outs = [
-        "Generated/WalletEngineFFI.swift",
-        "Generated/wallet_engineFFI.h",
     ],
     cmd_bash = """
     set -euo pipefail

@@ -4,7 +4,6 @@ swift_library(
     name = "HLSPlayback",
     module_name = "HLSPlayback",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -19,7 +18,6 @@ swift_library(
 swift_test(
     name = "HLSPlaybackTests",
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

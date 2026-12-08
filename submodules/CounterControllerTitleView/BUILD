@@ -4,7 +4,6 @@ swift_library(
     name = "CounterControllerTitleView",
     module_name = "CounterControllerTitleView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "ListSectionComponent",
     module_name = "ListSectionComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

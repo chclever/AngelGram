@@ -4,7 +4,6 @@ swift_library(
     name = "AttachmentFileController",
     module_name = "AttachmentFileController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

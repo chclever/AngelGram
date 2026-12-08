@@ -4,7 +4,6 @@ swift_library(
     name = "AnimatedTextComponent",
     module_name = "AnimatedTextComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

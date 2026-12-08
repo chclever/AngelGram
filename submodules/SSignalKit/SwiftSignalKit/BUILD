@@ -4,7 +4,6 @@ swift_library(
     name = "SwiftSignalKit",
     module_name = "SwiftSignalKit",
     srcs = glob([
-        "Source/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

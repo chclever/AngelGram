@@ -21,14 +21,8 @@ objc_library(
     enable_modules = True,
     module_name = "LegacyComponents",
     srcs = glob([
-        "Sources/*.m",
-        "Sources/*.mm",
-        "Sources/*.c",
-        "Sources/*.cpp",
-        "Sources/*.h",
     ]),
     hdrs = glob([
-        "PublicHeaders/**/*.h",
     ]),
     copts = [
         "-Werror",

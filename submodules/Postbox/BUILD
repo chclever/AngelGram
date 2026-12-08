@@ -67,7 +67,6 @@ swift_library(
     name = "Postbox",
     module_name = "Postbox",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -93,7 +92,6 @@ swift_library(
     name = "PostboxTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":Postbox",

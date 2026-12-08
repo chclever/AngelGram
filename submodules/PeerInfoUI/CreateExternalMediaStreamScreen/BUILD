@@ -4,7 +4,6 @@ swift_library(
     name = "CreateExternalMediaStreamScreen",
     module_name = "CreateExternalMediaStreamScreen",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

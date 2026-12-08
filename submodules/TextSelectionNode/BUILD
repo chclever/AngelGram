@@ -4,7 +4,6 @@ swift_library(
     name = "TextSelectionNode",
     module_name = "TextSelectionNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

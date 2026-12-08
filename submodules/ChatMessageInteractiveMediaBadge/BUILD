@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageInteractiveMediaBadge",
     module_name = "ChatMessageInteractiveMediaBadge",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

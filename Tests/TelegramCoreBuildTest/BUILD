@@ -25,7 +25,6 @@ module_name = "TelegramCoreBuildTest"
 swift_library(
     name = "Lib",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     data = [
     ],

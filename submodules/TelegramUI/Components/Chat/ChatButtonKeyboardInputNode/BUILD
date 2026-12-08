@@ -4,7 +4,6 @@ swift_library(
     name = "ChatButtonKeyboardInputNode",
     module_name = "ChatButtonKeyboardInputNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

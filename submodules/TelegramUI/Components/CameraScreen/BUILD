@@ -44,7 +44,6 @@ swift_library(
     name = "CameraScreen",
     module_name = "CameraScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "EmojiTextAttachmentView",
     module_name = "EmojiTextAttachmentView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

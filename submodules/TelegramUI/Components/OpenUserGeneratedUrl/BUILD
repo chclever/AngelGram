@@ -4,7 +4,6 @@ swift_library(
     name = "OpenUserGeneratedUrl",
     module_name = "OpenUserGeneratedUrl",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

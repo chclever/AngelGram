@@ -4,7 +4,6 @@ swift_library(
     name = "GradientBackground",
     module_name = "GradientBackground",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-O",

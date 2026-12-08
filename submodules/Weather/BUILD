@@ -4,7 +4,6 @@ swift_library(
     name = "Weather",
     module_name = "Weather",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

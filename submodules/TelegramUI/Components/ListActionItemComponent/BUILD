@@ -4,7 +4,6 @@ swift_library(
     name = "ListActionItemComponent",
     module_name = "ListActionItemComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

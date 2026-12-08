@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageCommunityChangedBubbleContentNode",
     module_name = "ChatMessageCommunityChangedBubbleContentNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

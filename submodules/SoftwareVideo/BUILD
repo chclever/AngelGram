@@ -4,7 +4,6 @@ swift_library(
     name = "SoftwareVideo",
     module_name = "SoftwareVideo",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

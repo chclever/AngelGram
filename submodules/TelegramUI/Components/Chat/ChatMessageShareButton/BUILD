@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageShareButton",
     module_name = "ChatMessageShareButton",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

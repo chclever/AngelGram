@@ -6,7 +6,6 @@ swift_library(
     name = "ChatMessageDateAndStatusNode",
     module_name = "ChatMessageDateAndStatusNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -38,7 +37,6 @@ swift_library(
     name = "ChatMessageDateAndStatusNodeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatMessageDateAndStatusNode",

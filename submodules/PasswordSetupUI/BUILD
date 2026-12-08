@@ -20,7 +20,6 @@ swift_library(
     name = "PasswordSetupUI",
     module_name = "PasswordSetupUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -56,7 +55,6 @@ swift_library(
     name = "PasswordSetupUITestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":PasswordSetupUI",

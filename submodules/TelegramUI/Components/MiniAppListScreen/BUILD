@@ -4,7 +4,6 @@ swift_library(
     name = "MiniAppListScreen",
     module_name = "MiniAppListScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

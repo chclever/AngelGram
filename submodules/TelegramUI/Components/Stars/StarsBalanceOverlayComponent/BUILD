@@ -4,7 +4,6 @@ swift_library(
     name = "StarsBalanceOverlayComponent",
     module_name = "StarsBalanceOverlayComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

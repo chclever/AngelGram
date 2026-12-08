@@ -4,7 +4,6 @@ swift_library(
     name = "ChatListTitleView",
     module_name = "ChatListTitleView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

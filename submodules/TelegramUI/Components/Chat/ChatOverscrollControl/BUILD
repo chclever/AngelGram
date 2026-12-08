@@ -4,7 +4,6 @@ swift_library(
     name = "ChatOverscrollControl",
     module_name = "ChatOverscrollControl",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

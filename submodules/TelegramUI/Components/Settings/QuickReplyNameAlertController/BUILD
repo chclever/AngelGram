@@ -4,7 +4,6 @@ swift_library(
     name = "QuickReplyNameAlertController",
     module_name = "QuickReplyNameAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

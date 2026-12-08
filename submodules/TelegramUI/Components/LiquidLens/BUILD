@@ -6,7 +6,6 @@ swift_library(
     name = "LiquidLens",
     module_name = "LiquidLens",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,7 +24,6 @@ swift_library(
     name = "LiquidLensTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":LiquidLens",

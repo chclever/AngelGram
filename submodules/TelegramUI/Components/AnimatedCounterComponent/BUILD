@@ -4,7 +4,6 @@ swift_library(
     name = "AnimatedCounterComponent",
     module_name = "AnimatedCounterComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

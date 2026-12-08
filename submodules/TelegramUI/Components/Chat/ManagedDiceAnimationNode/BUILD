@@ -4,7 +4,6 @@ swift_library(
     name = "ManagedDiceAnimationNode",
     module_name = "ManagedDiceAnimationNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

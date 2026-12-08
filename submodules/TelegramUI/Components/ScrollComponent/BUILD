@@ -4,7 +4,6 @@ swift_library(
     name = "ScrollComponent",
     module_name = "ScrollComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

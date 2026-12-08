@@ -4,7 +4,6 @@ swift_library(
     name = "PremiumAlertController",
     module_name = "PremiumAlertController",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

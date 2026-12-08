@@ -4,7 +4,6 @@ swift_library(
     name = "AnimatableProperty",
     module_name = "AnimatableProperty",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

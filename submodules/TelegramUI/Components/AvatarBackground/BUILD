@@ -4,7 +4,6 @@ swift_library(
     name = "AvatarBackground",
     module_name = "AvatarBackground",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

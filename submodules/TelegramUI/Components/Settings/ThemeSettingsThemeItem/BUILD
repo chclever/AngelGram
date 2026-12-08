@@ -4,7 +4,6 @@ swift_library(
     name = "ThemeSettingsThemeItem",
     module_name = "ThemeSettingsThemeItem",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "TinyThumbnail",
     module_name = "TinyThumbnail",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "RichTextAttachmentScreen",
     module_name = "RichTextAttachmentScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "CheckNode",
     module_name = "CheckNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

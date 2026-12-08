@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageReplyInfoNode",
     module_name = "ChatMessageReplyInfoNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

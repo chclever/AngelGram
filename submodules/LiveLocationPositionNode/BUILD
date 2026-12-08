@@ -4,7 +4,6 @@ swift_library(
     name = "LiveLocationPositionNode",
     module_name = "LiveLocationPositionNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

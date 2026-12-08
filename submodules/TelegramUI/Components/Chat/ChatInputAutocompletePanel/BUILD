@@ -4,7 +4,6 @@ swift_library(
     name = "ChatInputAutocompletePanel",
     module_name = "ChatInputAutocompletePanel",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "MessageHaptics",
     module_name = "MessageHaptics",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

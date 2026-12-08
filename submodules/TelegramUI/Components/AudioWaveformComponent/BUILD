@@ -4,7 +4,6 @@ swift_library(
     name = "AudioWaveformComponent",
     module_name = "AudioWaveformComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

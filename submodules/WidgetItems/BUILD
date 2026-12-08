@@ -4,7 +4,6 @@ swift_library(
     name = "WidgetItems",
     module_name = "WidgetItems",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -18,7 +17,6 @@ swift_library(
     name = "WidgetItems_iOS14",
     module_name = "WidgetItems_iOS14",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

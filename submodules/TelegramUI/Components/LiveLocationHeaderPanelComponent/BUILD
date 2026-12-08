@@ -4,7 +4,6 @@ swift_library(
     name = "LiveLocationHeaderPanelComponent",
     module_name = "LiveLocationHeaderPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "StorySetIndicatorComponent",
     module_name = "StorySetIndicatorComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

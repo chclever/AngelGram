@@ -4,7 +4,6 @@ swift_library(
     name = "DeviceAccess",
     module_name = "DeviceAccess",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

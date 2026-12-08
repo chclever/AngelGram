@@ -6,7 +6,6 @@ swift_library(
     name = "ChatMediaEditorScreen",
     module_name = "ChatMediaEditorScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -54,7 +53,6 @@ swift_library(
     name = "ChatMediaEditorScreenTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatMediaEditorScreen",

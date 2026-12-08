@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageEventLogPreviousMessageContentNode",
     module_name = "ChatMessageEventLogPreviousMessageContentNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

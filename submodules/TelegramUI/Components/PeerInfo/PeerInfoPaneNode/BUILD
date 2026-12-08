@@ -6,7 +6,6 @@ swift_library(
     name = "PeerInfoPaneNode",
     module_name = "PeerInfoPaneNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -29,7 +28,6 @@ swift_library(
     name = "PeerInfoPaneNodeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":PeerInfoPaneNode",

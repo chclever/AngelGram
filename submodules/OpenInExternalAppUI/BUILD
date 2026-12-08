@@ -4,7 +4,6 @@ swift_library(
     name = "OpenInExternalAppUI",
     module_name = "OpenInExternalAppUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

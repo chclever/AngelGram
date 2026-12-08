@@ -6,7 +6,6 @@ swift_library(
     name = "ComponentFlow",
     module_name = "ComponentFlow",
     srcs = glob([
-        "Source/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -26,7 +25,6 @@ swift_library(
     name = "ComponentFlowTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ComponentFlow",

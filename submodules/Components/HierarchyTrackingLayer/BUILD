@@ -4,7 +4,6 @@ swift_library(
     name = "HierarchyTrackingLayer",
     module_name = "HierarchyTrackingLayer",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

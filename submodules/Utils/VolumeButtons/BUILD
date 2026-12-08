@@ -4,7 +4,6 @@ swift_library(
     name = "VolumeButtons",
     module_name = "VolumeButtons",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

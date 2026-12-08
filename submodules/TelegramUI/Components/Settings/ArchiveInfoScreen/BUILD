@@ -4,7 +4,6 @@ swift_library(
     name = "ArchiveInfoScreen",
     module_name = "ArchiveInfoScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "RaiseToListen",
     module_name = "RaiseToListen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     deps = [
         "//submodules/RaiseToListen/Impl:RaiseToListenImpl",

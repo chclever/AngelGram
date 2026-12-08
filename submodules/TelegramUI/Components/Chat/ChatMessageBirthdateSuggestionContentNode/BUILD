@@ -4,7 +4,6 @@ swift_library(
     name = "ChatMessageBirthdateSuggestionContentNode",
     module_name = "ChatMessageBirthdateSuggestionContentNode",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

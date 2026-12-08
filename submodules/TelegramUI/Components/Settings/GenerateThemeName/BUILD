@@ -4,7 +4,6 @@ swift_library(
     name = "GenerateThemeName",
     module_name = "GenerateThemeName",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

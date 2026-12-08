@@ -4,7 +4,6 @@ swift_library(
     name = "PeerNameColorScreen",
     module_name = "PeerNameColorScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

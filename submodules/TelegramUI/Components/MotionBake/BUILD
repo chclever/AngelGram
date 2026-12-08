@@ -8,7 +8,6 @@ swift_library(
     name = "MotionBake",
     module_name = "MotionBake",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,7 +24,6 @@ swift_library(
     name = "MotionBakeTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":MotionBake",

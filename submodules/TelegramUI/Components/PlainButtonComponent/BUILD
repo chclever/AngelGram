@@ -4,7 +4,6 @@ swift_library(
     name = "PlainButtonComponent",
     module_name = "PlainButtonComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

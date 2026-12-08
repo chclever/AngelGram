@@ -4,7 +4,6 @@ swift_library(
     name = "ChatbotSetupScreen",
     module_name = "ChatbotSetupScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

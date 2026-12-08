@@ -6,7 +6,6 @@ swift_library(
     name = "MediaEditorBottomControls",
     module_name = "MediaEditorBottomControls",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -29,7 +28,6 @@ swift_library(
     name = "MediaEditorBottomControlsTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":MediaEditorBottomControls",

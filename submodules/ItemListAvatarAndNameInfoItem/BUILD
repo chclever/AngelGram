@@ -4,7 +4,6 @@ swift_library(
     name = "ItemListAvatarAndNameInfoItem",
     module_name = "ItemListAvatarAndNameInfoItem",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

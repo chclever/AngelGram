@@ -4,7 +4,6 @@ swift_library(
     name = "SemanticStatusNode",
     module_name = "SemanticStatusNode",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

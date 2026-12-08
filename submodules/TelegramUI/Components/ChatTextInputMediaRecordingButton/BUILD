@@ -4,7 +4,6 @@ swift_library(
     name = "ChatTextInputMediaRecordingButton",
     module_name = "ChatTextInputMediaRecordingButton",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "PremiumCoinComponent",
     module_name = "PremiumCoinComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

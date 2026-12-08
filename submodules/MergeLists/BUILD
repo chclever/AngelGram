@@ -4,7 +4,6 @@ swift_library(
     name = "MergeLists",
     module_name = "MergeLists",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

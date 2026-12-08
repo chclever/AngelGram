@@ -4,7 +4,6 @@ swift_library(
     name = "ChatScheduleTimeScreen",
     module_name = "ChatScheduleTimeScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

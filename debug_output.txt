@@ -1,0 +1,653 @@
+
+==================================================================
+## 0. Окружение
+==================================================================
+$ date
+Mon Dec  7 22:26:43 MSK 2026
+[exit=0]
+
+$ uname -a
+Linux DESKTOP-5KDP1DD 6.18.40.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Fri Jul 31 22:12:15 UTC 2026 x86_64 GNU/Linux
+[exit=0]
+
+$ sw_vers
+./debug.sh: line 15: sw_vers: command not found
+[exit=127]
+
+$ whoami
+fzq
+[exit=0]
+
+$ xcodebuild -version
+./debug.sh: line 15: xcodebuild: command not found
+[exit=127]
+
+$ xcode-select -p
+./debug.sh: line 15: xcode-select: command not found
+[exit=127]
+
+$ python3 --version
+Python 3.14.10
+[exit=0]
+
+$ git --version
+git version 2.56.1
+[exit=0]
+
+$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_3.0.1.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/Go/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Users/v3tm0/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/v3tm0/AppData/Local/Python/bin:/mnt/c/Users/v3tm0/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/v3tm0/go/bin:/mnt/c/Users/v3tm0/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl
+[exit=0]
+
+
+==================================================================
+## 1. Репозиторий
+==================================================================
+$ pwd
+/mnt/c/Users/v3tm0/Desktop/AngelGram/AngelGram-iOS
+[exit=0]
+
+$ git remote -v | sed -E 's#(https?://)[^/@]+@#\1***@#g'
+origin	git@github.com:chclever/AngelGram.git (fetch)
+origin	git@github.com:chclever/AngelGram.git (push)
+[exit=0]
+
+$ git rev-parse HEAD
+ca9bfdfdce4ecee9a1043cf1d2b9d76fa2bf428e
+[exit=0]
+
+$ git branch -a --list | head -30
+* main
+  remotes/origin/main
+[exit=0]
+
+$ git log -8 --format='%h %ad %an %s' --date=short
+ca9bfdfd 2026-12-07 chclever Apply Bazel 9 patch to rules_apple before Make.py
+e6e380ea 2026-12-07 chclever Clean gitmodules, pin rules_apple to 7ec28f79, add Bazel 9 patch
+584bdb94 2026-12-07 chclever Update rules_apple submodule
+a4f3c993 2026-12-07 chclever Comment out xctestrunner override in MODULE.bazel
+b840c7c5 2026-12-07 chclever Enable skipReadHistory, knockoutWallpaper, dustEffect, enableLocalTranslation, playerV2, profileV2, and settingsV2.
+0d6640a6 2026-12-07 chclever Add tgcalls submodule
+e81c36d7 2026-12-07 chclever Register submodules
+0df64def 2026-12-07 chclever Add rules_xcodeproj submodule
+[exit=0]
+
+$ git status --short | head -50
+?? check_subs.sh
+?? debug.sh
+?? debug_output.txt
+?? grep
+[exit=0]
+
+$ git describe --always --dirty
+ca9bfdfd
+[exit=0]
+
+$ cat build_number_offset
+3731
+[exit=0]
+
+$ cat versions.json
+{
+    "app": "13.5",
+    "xcode": "26.6",
+    "deploy_xcode": "26.6",
+    "bazel": "9.2.0:dd466352a3e4d3581b8898740ee1ff208866ccbe25f8d367c5dcb950219587e6",
+    "macos": "27"
+}[exit=0]
+
+$ cat .bazelversion 2>/dev/null || echo '.bazelversion отсутствует'
+.bazelversion отсутствует
+[exit=0]
+
+$ ls -la build-input/ | head -40
+ls: cannot access 'build-input/': No such file or directory
+[exit=0]
+
+
+==================================================================
+## 2. Сабмодули
+==================================================================
+$ cat .gitmodules
+
+[submodule "build-system/bazel-rules/rules_apple"]
+	path = build-system/bazel-rules/rules_apple
+	url = https://github.com/ali-fareed/rules_apple.git
+[submodule "build-system/bazel-rules/rules_swift"]
+	path = build-system/bazel-rules/rules_swift
+	url = https://github.com/bazelbuild/rules_swift.git
+[submodule "build-system/bazel-rules/apple_support"]
+	path = build-system/bazel-rules/apple_support
+	url = https://github.com/bazelbuild/apple_support.git
+[submodule "submodules/TgVoipWebrtc/tgcalls"]
+	path = submodules/TgVoipWebrtc/tgcalls
+	url = https://github.com/TelegramMessenger/tgcalls.git
+[submodule "third-party/libvpx/libvpx"]
+	path = third-party/libvpx/libvpx
+	url = https://github.com/webmproject/libvpx.git
+[submodule "third-party/webrtc/webrtc"]
+	path = third-party/webrtc/webrtc
+	url = https://github.com/ali-fareed/webrtc.git
+[submodule "build-system/bazel-rules/rules_xcodeproj"]
+	path = build-system/bazel-rules/rules_xcodeproj
+	url = https://github.com/MobileNativeFoundation/rules_xcodeproj.git
+[submodule "third-party/dav1d/dav1d"]
+	path = third-party/dav1d/dav1d
+	url = https://github.com/ali-fareed/dav1d.git
+[submodule "third-party/td/td"]
+	path = third-party/td/td
+	url = https://github.com/tdlib/td
+[submodule "third-party/wallet-engine"]
+	path = third-party/wallet-engine/wallet-engine
+	url = https://github.com/i582/wallet-engine.git
+[submodule "submodules/tlottie/tlottie"]
+	path = submodules/tlottie/tlottie
+	url = https://github.com/dkaraush/tlottie.git
+[submodule "third-party/mtproto-engine"]
+	path = third-party/mtproto-engine
+	url = https://github.com/TelegramMessenger/mtproto-engine.git
+[submodule "third-party/tinyasr/tinyasr"]
+	path = third-party/tinyasr/tinyasr
+	url = https://github.com/dkaraush/tinyasr.git
+[submodule "third-party/tinylid/tinylid"]
+	path = third-party/tinylid/tinylid
+	url = https://github.com/dkaraush/tinylid.git
+[exit=0]
+
+$ git submodule status 2>&1 | head -80
+ acb426181cf6171fd17d7ad8cef6dc9963a49435 build-system/bazel-rules/apple_support (2.13.0-4-gacb4261)
+ 7ec28f7997f2f7d3191e3ff719f8ef0e341bd38c build-system/bazel-rules/rules_apple (4.1.2-9-g7ec28f79)
+ a79cfe17b48ade7a3c2073c3e00363259b75c8ed build-system/bazel-rules/rules_swift (4.3.0-18-ga79cfe17)
+ 9aa016a9409dd3ff615f8b80a59161b50489e71e build-system/bazel-rules/rules_xcodeproj (4.1.0-23-g9aa016a9)
+ 690e8150f36ce6d7144cc11aa12217a31f1f3e5d submodules/TgVoipWebrtc/tgcalls (ios-release-11.13-153-g690e815)
+ b6488610e87b568b58786af51c06d6c81acc57e1 submodules/tlottie/tlottie (v1.0.7-4-gb648861)
+ 330e20672e85f9de1678dccd6957845898ef57a1 third-party/dav1d/dav1d (1.5.0-23-g330e206)
+ ae5ba64a703f7170b9f285615216de434ddaad48 third-party/libvpx/libvpx (v1.17.0-128-gae5ba64a7)
+ f2807beb89bc0d33dd4613a1d6297fa1096f7362 third-party/mtproto-engine (heads/main)
+ d18edaa2992e9caf2968d44b5fb8bec52ebd1e66 third-party/td/td (v1.8.0-11471-gd18edaa29)
+ 4171b3adb0b5fbeb99864435910d21cc40057652 third-party/tinyasr/tinyasr (heads/main)
+ 5fea3f090665ecec763589a5b1c5af43595e3e6d third-party/tinylid/tinylid (heads/main)
+-88df18f89229e1dd6da624ada8fef66906211830 third-party/wallet-engine/wallet-engine
+ e3dfe44d1aea15a1aabded19d71884412e772245 third-party/webrtc/webrtc (heads/M123)
+[exit=0]
+
+$ git ls-tree HEAD build-system/bazel-rules/rules_apple build-system/bazel-rules/rules_swift build-system/bazel-rules/apple_support build-system/bazel-rules/rules_xcodeproj
+160000 commit acb426181cf6171fd17d7ad8cef6dc9963a49435	build-system/bazel-rules/apple_support
+160000 commit 7ec28f7997f2f7d3191e3ff719f8ef0e341bd38c	build-system/bazel-rules/rules_apple
+160000 commit a79cfe17b48ade7a3c2073c3e00363259b75c8ed	build-system/bazel-rules/rules_swift
+160000 commit 9aa016a9409dd3ff615f8b80a59161b50489e71e	build-system/bazel-rules/rules_xcodeproj
+[exit=0]
+
+
+==================================================================
+## 3. rules_apple (рабочая копия)
+==================================================================
+$ ls -la build-system/bazel-rules/rules_apple | head -40
+total 40
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 .
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:01 ..
+drwxrwxrwx 1 fzq fzq   512 Dec  7 19:59 .bazelci
+-rwxrwxrwx 1 fzq fzq   874 Dec  7 19:59 .bazelrc
+-rwxrwxrwx 1 fzq fzq     8 Dec  7 19:59 .bazelversion
+drwxrwxrwx 1 fzq fzq   512 Dec  7 19:59 .bcr
+-rwxrwxrwx 1 fzq fzq    67 Dec  7 19:59 .git
+drwxrwxrwx 1 fzq fzq   512 Dec  7 19:59 .github
+-rwxrwxrwx 1 fzq fzq    28 Dec  7 19:59 .gitignore
+-rwxrwxrwx 1 fzq fzq   288 Dec  7 19:59 .pre-commit-config.yaml
+-rwxrwxrwx 1 fzq fzq   305 Dec  7 19:59 AUTHORS
+-rwxrwxrwx 1 fzq fzq   329 Dec  7 19:59 BUILD
+-rwxrwxrwx 1 fzq fzq    85 Dec  7 19:59 CODEOWNERS
+-rwxrwxrwx 1 fzq fzq  1389 Dec  7 19:59 CONTRIBUTING.md
+-rwxrwxrwx 1 fzq fzq 11358 Dec  7 19:59 LICENSE
+-rwxrwxrwx 1 fzq fzq  6127 Dec  7 19:59 MAINTENANCE.md
+-rwxrwxrwx 1 fzq fzq  1465 Dec  7 19:59 MODULE.bazel
+-rwxrwxrwx 1 fzq fzq  2954 Dec  7 19:59 README.md
+-rwxrwxrwx 1 fzq fzq  2129 Dec  7 19:59 WORKSPACE
+-rwxrwxrwx 1 fzq fzq     0 Dec  7 19:59 WORKSPACE.bzlmod
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 apple
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 doc
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 examples
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 test
+drwxrwxrwx 1 fzq fzq   512 Dec  7 20:00 tools
+[exit=0]
+
+$ ls -la build-system/bazel-rules/rules_apple/.git 2>&1 | head -5
+-rwxrwxrwx 1 fzq fzq 67 Dec  7 19:59 build-system/bazel-rules/rules_apple/.git
+[exit=0]
+
+$ git -C build-system/bazel-rules/rules_apple rev-parse HEAD
+7ec28f7997f2f7d3191e3ff719f8ef0e341bd38c
+[exit=0]
+
+$ git -C build-system/bazel-rules/rules_apple describe --tags --always
+4.1.2-9-g7ec28f79
+[exit=0]
+
+$ git -C build-system/bazel-rules/rules_apple log -5 --format='%h %ad %s' --date=short
+7ec28f79 2025-09-08 Fix CI for latest Bazel (#2780)
+1133a5f0 2025-09-05 Add ability to collect launch information from `bazel run` (#2774)
+c53a4684 2025-08-21 Use `bootstatus -b` for `bazel run` of a simulator application (#2771)
+7ce968de 2025-08-21 Fix `bazel run` for applications when `devicectl` returns incomplete data (#2769)
+56b14ea3 2025-08-21 Add `BAZEL_SIMCTL_LAUNCH_FLAGS` and `BAZEL_DEVICECTL_LAUNCH_FLAGS` env variable options (#2770)
+[exit=0]
+
+$ git -C build-system/bazel-rules/rules_apple remote -v | sed -E 's#(https?://)[^/@]+@#\1***@#g'
+origin	https://github.com/ali-fareed/rules_apple.git (fetch)
+origin	https://github.com/ali-fareed/rules_apple.git (push)
+[exit=0]
+
+$ git -C build-system/bazel-rules/rules_apple status --short | head -30
+[exit=0]
+
+--- git diff --stat (видно, наложен ли патч):
+$ git -C build-system/bazel-rules/rules_apple diff --stat | head -30
+[exit=0]
+
+--- История linking_support.bzl:
+$ git -C build-system/bazel-rules/rules_apple log -5 --format='%h %ad %s' --date=short -- apple/internal/linking_support.bzl
+717c51ea 2025-07-06 bump buildifier in bazelci and correct new lints (#2749)
+2b1d4e2e 2025-05-22 Disable include scanning to work around issue with GrepIncludes actions (#2720)
+9d48ae6c 2025-04-19 Remove upstream get_cpu usage (#2670)
+a5f5b48d 2025-02-18 Fix Bazel 8 crash when generating dsym or linkmap paths (#2651)
+4c9163a5 2024-12-11 Make `AppleDynamicFrameworkInfo` public (#2620)
+[exit=0]
+
+--- MODULE.bazel самого rules_apple:
+$ head -40 build-system/bazel-rules/rules_apple/MODULE.bazel
+"""rules_apple MODULE.bazel file"""
+
+module(
+    name = "rules_apple",
+    version = "0",
+    bazel_compatibility = [">=7.0.0"],
+    compatibility_level = 1,
+)
+
+bazel_dep(name = "apple_support", version = "1.21.1", repo_name = "build_bazel_apple_support")
+bazel_dep(name = "bazel_features", version = "1.30.0")
+bazel_dep(name = "bazel_skylib", version = "1.7.1")
+bazel_dep(name = "platforms", version = "0.0.11")
+bazel_dep(name = "rules_cc", version = "0.1.2")
+bazel_dep(
+    name = "rules_swift",
+    version = "2.4.0",
+    max_compatibility_level = 3,
+    repo_name = "build_bazel_rules_swift",
+)
+
+# Test with latest rules_swift without requiring users to use this version
+single_version_override(
+    module_name = "rules_swift",
+    version = "3.0.2",
+)
+
+bazel_dep(name = "rules_python", version = "1.3.0")
+bazel_dep(name = "rules_shell", version = "0.3.0")
+
+bazel_dep(
+    name = "stardoc",
+    version = "0.8.0",
+    dev_dependency = True,
+    repo_name = "io_bazel_stardoc",
+)
+
+non_module_deps = use_extension("//apple:extensions.bzl", "non_module_deps")
+use_repo(non_module_deps, "xctestrunner")
+
+[exit=0]
+
+$ cat build-system/bazel-rules/rules_apple/.bazelversion 2>/dev/null || echo 'нет .bazelversion'
+rolling
+[exit=0]
+
+
+==================================================================
+## 4. Где вызывается get_split_build_configs
+==================================================================
+$ grep -rn 'get_split_build_configs' build-system/bazel-rules/ --include='*.bzl' --include='*.patch' 2>/dev/null | head -30
+build-system/bazel-rules/rules_apple/apple/internal/linking_support.bzl:207:    split_build_configs = apple_common.get_split_build_configs(ctx)
+build-system/bazel-rules/rules_apple/apple/internal/rule_attrs.bzl:129:        # `apple_common.get_split_build_configs(...)`` doesn't require that this attr be called
+[exit=0]
+
+$ grep -rn 'get_split_build_configs' build-system/bazel-patches/ 2>/dev/null | head -30
+[exit=0]
+
+--- linking_support.bzl строки 190-220:
+$ sed -n '190,220p' build-system/bazel-rules/rules_apple/apple/internal/linking_support.bzl
+        *   `debug_outputs_provider`: An AppleDebugOutputs provider
+    """
+
+    # TODO: Delete when we drop bazel 7.x
+    legacy_linking_function = getattr(apple_common, "link_multi_arch_binary", None)
+    if legacy_linking_function:
+        return legacy_linking_function(
+            ctx = ctx,
+            avoid_deps = avoid_deps,
+            extra_linkopts = extra_linkopts,
+            extra_link_inputs = extra_link_inputs,
+            extra_requested_features = extra_requested_features,
+            extra_disabled_features = extra_disabled_features,
+            variables_extension = variables_extension,
+            stamp = stamp,
+        )
+
+    split_build_configs = apple_common.get_split_build_configs(ctx)
+    split_deps = ctx.split_attr.deps
+
+    if split_deps and split_deps.keys() != cc_toolchains.keys():
+        fail(("Split transition keys are different between 'deps' [%s] and " +
+              "'_cc_toolchain_forwarder' [%s]") % (
+            split_deps.keys(),
+            cc_toolchains.keys(),
+        ))
+
+    avoid_cc_infos = [
+        dep[AppleDynamicFrameworkInfo].cc_info
+        for dep in avoid_deps
+        if AppleDynamicFrameworkInfo in dep
+[exit=0]
+
+--- Другие вызовы apple_common.* в linking_support.bzl:
+$ grep -n 'apple_common\.' build-system/bazel-rules/rules_apple/apple/internal/linking_support.bzl | head -40
+44:ObjcInfo = apple_common.Objc
+81:        common_variables = apple_common.compilation_support.build_common_variables(
+107:        linking_outputs = apple_common.compilation_support.register_fully_link_action(
+207:    split_build_configs = apple_common.get_split_build_configs(ctx)
+249:        common_variables = apple_common.compilation_support.build_common_variables(
+305:        executable = apple_common.compilation_support.register_configuration_specific_link_actions(
+438:            path will be added to linkopts via `-bundle_loader`, and the `apple_common.Objc`
+477:        *   `objc`: The `apple_common.Objc` provider containing information about the targets
+570:        xcode_config = ctx.attr._xcode_config[apple_common.XcodeVersionConfig],
+617:        xcode_config = ctx.attr._xcode_config[apple_common.XcodeVersionConfig],
+636:      xcode_config: The `apple_common.XcodeVersionConfig` provider used to
+666:    This Stalark version is an experimental re-write of the apple_common.link_multi_arch_binary API
+[exit=0]
+
+
+==================================================================
+## 5. Патчи
+==================================================================
+$ ls -la build-system/bazel-patches/
+total 16
+drwxrwxrwx 1 fzq fzq  512 Dec  7 22:02 .
+drwxrwxrwx 1 fzq fzq  512 Dec  6 20:03 ..
+-rwxrwxrwx 1 fzq fzq  113 Dec  6 20:03 BUILD
+-rwxrwxrwx 1 fzq fzq 1785 Dec  6 20:03 CLAUDE.md
+-rwxrwxrwx 1 fzq fzq 1102 Dec  7 22:02 rules_apple-bazel9.patch
+-rwxrwxrwx 1 fzq fzq  667 Dec  6 20:03 xctestrunner-collect-test-diagnostics.patch
+-rwxrwxrwx 1 fzq fzq  691 Dec  6 20:03 xctestrunner-expected-failures.patch
+[exit=0]
+
+$ cat build-system/bazel-patches/CLAUDE.md 2>/dev/null | head -120
+# Patches to external repositories
+
+`MODULE.bazel` applies the patches in this directory.
+
+## `xctestrunner-collect-test-diagnostics.patch`
+
+rules_apple's `ios_test_runner` drives xcodebuild through xctestrunner, which passes `-collect-test-diagnostics=never`.
+xcodebuild reads that `=` spelling as a build setting and silently ignores it (`-collect-test-diagnostics=bogus` is
+accepted; `-collect-test-diagnostics bogus` is rejected), so diagnostics stay `on-failure` and every failing run ends in
+`simctl diagnose -l -b --timeout=600 …`, which can hold the run for up to 10 minutes after its last test (and the
+timeout stops while the Mac sleeps). The patch passes the flag and its value as two arguments. An xctestrunner bump that
+no longer matches the patch fails the build rather than quietly bringing the stall back.
+
+**If a failing run still stalls after its `Test Suite … failed` line:** `pgrep -fl "simctl diagnose"`. A hit means the
+patch is not in effect; killing that process is safe (it only collects logs) and the run returns at once with its real
+result. Scripts that call xcodebuild themselves pass `-collect-test-diagnostics never`, as two arguments.
+
+## `xctestrunner-expected-failures.patch`
+
+After the tests, xctestrunner copies the attachments of every test with a failure out of the result bundle
+(`xcresult_util._ExposeAttachments`). A test whose failures were all expected (`XCTExpectFailure`) is among them, and its
+`activitySummaries` can have no `_values`: the runner raised `KeyError: '_values'` and the target FAILED although every
+test passed ("Executed N tests, with 0 failures"). The patch reads an absent list as empty. Without it, no Bazel-run
+iOS test can use `XCTExpectFailure` (the composer harness's `HarnessLegacyCrossBlockEditUndoTests` do).
+[exit=0]
+
+--- Применён ли патч сейчас? (reverse --check, 0 = патч уже применён):
+$ git -C build-system/bazel-rules/rules_apple apply -R --check ../../../build-system/bazel-patches/rules_apple-bazel9.patch
+error: patch failed: apple/internal/platform_support.bzl:93
+error: apple/internal/platform_support.bzl: patch does not apply
+[exit=1]
+
+--- Применился бы патч на чистое дерево? (forward --check, 0 = ещё не применён и применим):
+$ git -C build-system/bazel-rules/rules_apple apply --check ../../../build-system/bazel-patches/rules_apple-bazel9.patch
+[exit=0]
+
+--- Список файлов, которые трогает патч:
+$ grep -E '^(diff --git|\+\+\+ )' build-system/bazel-patches/rules_apple-bazel9.patch | head -60
+diff --git a/apple/internal/platform_support.bzl b/apple/internal/platform_support.bzl
++++ b/apple/internal/platform_support.bzl
+[exit=0]
+
+--- Патч целиком (до 400 строк):
+$ head -400 build-system/bazel-patches/rules_apple-bazel9.patch
+diff --git a/apple/internal/platform_support.bzl b/apple/internal/platform_support.bzl
+index 3023a550..eaaa9a11 100644
+--- a/apple/internal/platform_support.bzl
++++ b/apple/internal/platform_support.bzl
+@@ -93,7 +93,18 @@ def _platform_prerequisites(
+       A struct representing the collected platform information.
+     """
+     platform_type_attr = getattr(apple_common.platform_type, platform_type_string)
+-    platform = apple_fragment.multi_arch_platform(platform_type_attr)
++    if platform_type_string == "ios":
++        platform = apple_common.platform.ios_device
++    elif platform_type_string == "macos":
++        platform = apple_common.platform.macos
++    elif platform_type_string == "tvos":
++        platform = apple_common.platform.tvos_device
++    elif platform_type_string == "watchos":
++        platform = apple_common.platform.watchos_device
++    elif platform_type_string == "visionos":
++        platform = apple_common.platform.visionos_device
++    else:
++        platform = apple_common.platform.ios_device
+ 
+     if explicit_minimum_os:
+         minimum_os = explicit_minimum_os
+[exit=0]
+
+
+==================================================================
+## 6. Bazel
+==================================================================
+Бинарник: 
+$ cat .bazelrc | head -80
+build --action_env=ZERO_AR_DATE=1
+
+build --enable_platform_specific_config
+
+# Download dependencies directly if the remote downloader configured by --cacheHost fails.
+build --experimental_remote_downloader_local_fallback
+
+# Keeps $(TARGET_CPU) as "ios_sim_arm64" rather than "aarch64". Removing this does not
+# fail the build: the third-party genrules silently pick the wrong build directory.
+build --noincompatible_target_cpu_from_platform
+
+# macOS-specific settings (auto-applied on macOS via --enable_platform_specific_config)
+build:macos --features=debug_prefix_map_pwd_is_dot
+build:macos --features=swift.cacheable_swiftmodules
+build:macos --features=swift.debug_prefix_map
+build:macos --features=swift.enable_vfsoverlays
+build:dbg --features=swift.emit_swiftsourceinfo
+
+# Linux-specific settings (auto-applied on Linux via --enable_platform_specific_config)
+build:linux --action_env=CC
+build:linux --action_env=CXX
+
+build --strategy=Genrule=standalone
+build --spawn_strategy=standalone
+
+build:macos --strategy=SwiftCompile=worker
+
+common:macos --features=swift.use_global_module_cache
+common:macos --features=oso_prefix_is_pwd
+[exit=0]
+
+$ ls -la MODULE.bazel MODULE.bazel.lock 2>&1
+-rwxrwxrwx 1 fzq fzq   17960 Dec  7 21:10 MODULE.bazel
+-rwxrwxrwx 1 fzq fzq 1376515 Dec  6 20:02 MODULE.bazel.lock
+[exit=0]
+
+$ git log -5 --format='%h %ad %s' --date=short -- MODULE.bazel MODULE.bazel.lock
+a4f3c993 2026-12-07 Comment out xctestrunner override in MODULE.bazel
+5314bd2b 2026-12-06 init
+[exit=0]
+
+
+==================================================================
+## 7. Сравнение с upstream (TelegramMessenger/Telegram-iOS)
+==================================================================
+$ git ls-remote https://github.com/TelegramMessenger/Telegram-iOS.git HEAD 2>&1 | head -3
+4334a025cfdfcbf10ed5d98d5f07914797e7c19f	HEAD
+[exit=0]
+
+Remote 'upstream' не настроен. Если хотите сравнить, добавьте:
+  git remote add upstream https://github.com/TelegramMessenger/Telegram-iOS.git
+--- Адрес rules_apple в .gitmodules:
+$ git config -f .gitmodules --get-regexp 'submodule.*rules_apple.*'
+submodule.build-system/bazel-rules/rules_apple.path build-system/bazel-rules/rules_apple
+submodule.build-system/bazel-rules/rules_apple.url https://github.com/ali-fareed/rules_apple.git
+[exit=0]
+
+
+==================================================================
+## 8. GitHub Actions workflow
+==================================================================
+$ ls -la .github/workflows/ 2>&1
+total 4
+drwxrwxrwx 1 fzq fzq  512 Dec  7 22:07 .
+drwxrwxrwx 1 fzq fzq  512 Dec  6 20:02 ..
+-rwxrwxrwx 1 fzq fzq 3963 Dec  7 22:07 build.yml
+[exit=0]
+
+------ .github/workflows/build.yml ------
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-26
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: 'recursive'
+          fetch-depth: '0'
+
+      - name: Set active Xcode path
+        run: |
+          XCODE_VERSION=$(python3 -c 'import json; print(json.load(open("versions.json"))["xcode"])')
+          TARGET_DEV_DIR="/Applications/Xcode_${XCODE_VERSION}.app/Contents/Developer"
+          if [ -d "$TARGET_DEV_DIR" ]; then
+            sudo xcode-select -s "$TARGET_DEV_DIR"
+          else
+            echo "Warning: $TARGET_DEV_DIR not found. Available Xcode installations:"
+            ls -d /Applications/Xcode*.app || true
+            LATEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1)
+            if [ -n "$LATEST_XCODE" ]; then
+              sudo xcode-select -s "$LATEST_XCODE/Contents/Developer"
+            fi
+          fi
+          xcode-select -p
+          xcodebuild -version
+
+      - name: Create canonical source directory
+        run: |
+          set -x
+          sudo mkdir -p /Users/Shared
+          sudo rm -rf /Users/Shared/telegram-ios
+          cp -R "$GITHUB_WORKSPACE" /Users/Shared/telegram-ios
+
+      - name: Build the App
+        run: |
+          set -ex
+
+          # source code paths are included in the final binary, so we need to make them stable across builds
+          SOURCE_DIR=/Users/Shared/telegram-ios
+
+          # use canonical bazel root
+          BAZEL_USER_ROOT="/private/var/tmp/_bazel_containerhost"
+
+          cd "$SOURCE_DIR"
+
+          BUILD_NUMBER_OFFSET="$(cat build_number_offset)"
+
+          APP_VERSION=$(python3 -c 'import json; print(json.load(open("versions.json"))["app"])')
+          COMMIT_COUNT=$(git rev-list --count HEAD)
+          BUILD_NUMBER=$((COMMIT_COUNT + BUILD_NUMBER_OFFSET))
+
+          echo "BUILD_NUMBER=$BUILD_NUMBER" >> "$GITHUB_ENV"
+          echo "APP_VERSION=$APP_VERSION" >> "$GITHUB_ENV"
+
+          python3 build-system/Make/ImportCertificates.py --path build-system/fake-codesigning/certs
+          if git -C build-system/bazel-rules/rules_apple apply --check ../../../build-system/bazel-patches/rules_apple-bazel9.patch 2>/dev/null; then
+            git -C build-system/bazel-rules/rules_apple apply ../../../build-system/bazel-patches/rules_apple-bazel9.patch
+          fi
+          python3 -u build-system/Make/Make.py \
+            --bazelUserRoot="$BAZEL_USER_ROOT" \
+            build \
+            --configurationPath="build-system/appstore-configuration.json" \
+            --codesigningInformationPath=build-system/fake-codesigning \
+            --configuration=release_arm64 \
+            --buildNumber="$BUILD_NUMBER"
+
+          # collect ipa
+          OUTPUT_PATH="build/artifacts"
+          rm -rf "$OUTPUT_PATH"
+          mkdir -p "$OUTPUT_PATH"
+          for f in bazel-out/applebin_ios-ios_arm*-opt-ST-*/bin/Telegram/Telegram.ipa; do
+            cp "$f" "$OUTPUT_PATH/"
+          done
+
+          # collect dsym
+          rm -rf build/DSYMs
+          mkdir -p build/DSYMs
+          for f in bazel-out/applebin_ios-ios_arm*-opt-ST-*/bin/Telegram/*.dSYM; do
+            cp -R "$f" build/DSYMs/
+          done
+          zip -r "./$OUTPUT_PATH/Telegram.DSYMs.zip" build/DSYMs 1>/dev/null
+
+      - name: Create Release and Upload Assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="build-${{ env.BUILD_NUMBER }}"
+          TITLE="Telegram ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }})"
+          NOTES="An unsigned build of Telegram for iOS ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }})"
+
+          gh release create "$TAG" \
+            /Users/Shared/telegram-ios/build/artifacts/Telegram.ipa \
+            /Users/Shared/telegram-ios/build/artifacts/Telegram.DSYMs.zip \
+            --title "$TITLE" \
+            --notes "$NOTES"
+
+==================================================================
+## 9. Раннер: что может влиять на состояние
+==================================================================
+$ ls -la /Users/Shared/ | head -30
+ls: cannot access '/Users/Shared/': No such file or directory
+[exit=0]
+
+$ ls -la /private/var/tmp/_bazel_containerhost 2>&1 | head -10
+ls: cannot access '/private/var/tmp/_bazel_containerhost': No such file or directory
+[exit=0]
+
+$ ps aux | grep -i -E 'bazel|Runner.Listener' | grep -v grep | head -10
+[exit=0]
+
+
+==================================================================
+## ГОТОВО
+==================================================================
+Вывод сохранён в: /mnt/c/Users/v3tm0/Desktop/AngelGram/AngelGram-iOS/debug_output.txt

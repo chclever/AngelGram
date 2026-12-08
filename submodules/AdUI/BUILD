@@ -4,7 +4,6 @@ swift_library(
     name = "AdUI",
     module_name = "AdUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

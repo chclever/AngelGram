@@ -4,7 +4,6 @@ swift_library(
     name = "StatisticsUI",
     module_name = "StatisticsUI",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

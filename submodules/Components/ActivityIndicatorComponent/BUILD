@@ -4,7 +4,6 @@ swift_library(
     name = "ActivityIndicatorComponent",
     module_name = "ActivityIndicatorComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

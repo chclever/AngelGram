@@ -4,7 +4,6 @@ swift_library(
     name = "NotificationExceptionsScreen",
     module_name = "NotificationExceptionsScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,7 +4,6 @@ swift_library(
     name = "AvatarPlaceholderColors",
     module_name = "AvatarPlaceholderColors",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -23,7 +22,6 @@ swift_library(
     module_name = "AvatarPlaceholderColorsTestSupport",
     testonly = True,
     srcs = glob([
-        "TestSupport/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

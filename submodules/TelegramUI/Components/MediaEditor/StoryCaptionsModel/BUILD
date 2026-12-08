@@ -5,7 +5,6 @@ swift_library(
     name = "StoryCaptionsModel",
     module_name = "StoryCaptionsModel",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -22,7 +21,6 @@ swift_library(
 swift_test(
     name = "StoryCaptionsModelTests",
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,7 +6,6 @@ swift_library(
     name = "RichTextEditorMediaView",
     module_name = "RichTextEditorMediaView",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -38,7 +37,6 @@ swift_library(
     name = "RichTextEditorMediaViewTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":RichTextEditorMediaView",

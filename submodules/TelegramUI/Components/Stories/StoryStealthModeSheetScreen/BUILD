@@ -4,7 +4,6 @@ swift_library(
     name = "StoryStealthModeSheetScreen",
     module_name = "StoryStealthModeSheetScreen",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

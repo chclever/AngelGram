@@ -4,7 +4,6 @@ swift_library(
     name = "ListMultilineTextFieldItemComponent",
     module_name = "ListMultilineTextFieldItemComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

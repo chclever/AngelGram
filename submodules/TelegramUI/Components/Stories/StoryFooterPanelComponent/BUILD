@@ -6,7 +6,6 @@ swift_library(
     name = "StoryFooterPanelComponent",
     module_name = "StoryFooterPanelComponent",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -33,7 +32,6 @@ swift_library(
     name = "StoryFooterPanelComponentTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":StoryFooterPanelComponent",

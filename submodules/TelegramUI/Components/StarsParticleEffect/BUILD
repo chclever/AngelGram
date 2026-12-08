@@ -4,7 +4,6 @@ swift_library(
     name = "StarsParticleEffect",
     module_name = "StarsParticleEffect",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

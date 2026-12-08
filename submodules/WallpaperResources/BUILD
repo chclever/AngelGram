@@ -4,7 +4,6 @@ swift_library(
     name = "WallpaperResources",
     module_name = "WallpaperResources",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,14 +6,8 @@ objc_library(
     enable_modules = True,
     module_name = "ImageDCT",
     srcs = glob([
-        "Sources/**/*.m",
-        "Sources/**/*.mm",
-        "Sources/**/*.c",
-        "Sources/**/*.cpp",
-        "Sources/**/*.h",
     ]),
     hdrs = glob([
-        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

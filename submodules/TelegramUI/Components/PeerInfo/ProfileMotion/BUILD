@@ -6,7 +6,6 @@ swift_library(
     name = "ProfileMotion",
     module_name = "ProfileMotion",
     srcs = glob([
-        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -24,7 +23,6 @@ swift_library(
     name = "ProfileMotionTestsLib",
     testonly = True,
     srcs = glob([
-        "Tests/**/*.swift",
     ]),
     deps = [
         ":ProfileMotion",

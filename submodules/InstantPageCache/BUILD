@@ -4,7 +4,6 @@ swift_library(
     name = "InstantPageCache",
     module_name = "InstantPageCache",
     srcs = glob([
-		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
