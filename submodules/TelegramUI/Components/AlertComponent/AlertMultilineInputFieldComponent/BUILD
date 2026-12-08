@@ -4,6 +4,7 @@ swift_library(
     name = "AlertMultilineInputFieldComponent",
     module_name = "AlertMultilineInputFieldComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

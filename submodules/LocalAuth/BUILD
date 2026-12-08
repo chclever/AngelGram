@@ -4,6 +4,7 @@ swift_library(
     name = "LocalAuth",
     module_name = "LocalAuth",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

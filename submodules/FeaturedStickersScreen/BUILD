@@ -4,6 +4,7 @@ swift_library(
     name = "FeaturedStickersScreen",
     module_name = "FeaturedStickersScreen",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

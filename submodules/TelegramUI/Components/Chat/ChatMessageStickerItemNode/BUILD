@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageStickerItemNode",
     module_name = "ChatMessageStickerItemNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

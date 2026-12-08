@@ -291,6 +291,8 @@ cc_library(
     copts = COPTS,
     local_defines = ["hwy_test_EXPORTS"],
     textual_hdrs = [
+        "hwy/tests/test_util-inl.h",
+        "hwy/tests/hwy_gtest.h",
     ],
     # Must not depend on a gtest variant, which can conflict with the
     # GUNIT_INTERNAL_BUILD_MODE defined by the test.

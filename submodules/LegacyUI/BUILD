@@ -4,6 +4,7 @@ swift_library(
     name = "LegacyUI",
     module_name = "LegacyUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

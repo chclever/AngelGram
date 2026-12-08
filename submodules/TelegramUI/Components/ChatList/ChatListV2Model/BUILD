@@ -5,6 +5,7 @@ swift_library(
     name = "ChatListV2Model",
     module_name = "ChatListV2Model",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -21,6 +22,7 @@ swift_library(
 swift_test(
     name = "ChatListV2ModelTests",
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

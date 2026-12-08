@@ -6,8 +6,12 @@ objc_library(
     enable_modules = True,
     module_name = "LibYuvBinding",
     srcs = glob([
+        "Sources/**/*.m",
+        "Sources/**/*.c",
+        "Sources/**/*.h",
     ], allow_empty=True),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

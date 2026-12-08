@@ -4,6 +4,7 @@ swift_library(
     name = "MessageInputActionButtonComponent",
     module_name = "MessageInputActionButtonComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

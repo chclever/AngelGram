@@ -12,6 +12,16 @@ arch_specific_crc32c_sources = select({
 })
 
 crc32c_sources = ["third_party/crc32c/src/" + x for x in [
+    "crc32c_portable.cc",
+    "crc32c.cc",
+    "crc32c_arm64.h",
+    "crc32c_internal.h",
+    "crc32c_prefetch.h",
+    "crc32c_read_le.h",
+    "crc32c_round_up.h",
+    "crc32c_sse42.h",
+    "crc32c_sse42_check.h",
+    "crc32c_arm64_check.h",
 ]] + arch_specific_crc32c_sources
 
 cc_library(

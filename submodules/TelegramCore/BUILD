@@ -46,6 +46,7 @@ swift_library(
     name = "TelegramCoreTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]) + ["//submodules/TelegramCore/SyncCore:SyncModelBindingsSwift"],
     copts = [
         "-DTELEGRAM_NEWS_FEED_API",

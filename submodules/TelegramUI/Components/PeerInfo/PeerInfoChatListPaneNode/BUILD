@@ -4,6 +4,7 @@ swift_library(
     name = "PeerInfoChatListPaneNode",
     module_name = "PeerInfoChatListPaneNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

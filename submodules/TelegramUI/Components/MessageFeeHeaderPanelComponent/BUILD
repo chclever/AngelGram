@@ -4,6 +4,7 @@ swift_library(
     name = "MessageFeeHeaderPanelComponent",
     module_name = "MessageFeeHeaderPanelComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

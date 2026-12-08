@@ -6,6 +6,7 @@ swift_library(
     name = "DatePickerNode",
     module_name = "DatePickerNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "DatePickerNodeTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":DatePickerNode",

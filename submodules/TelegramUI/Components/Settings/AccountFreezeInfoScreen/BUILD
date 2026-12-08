@@ -4,6 +4,7 @@ swift_library(
     name = "AccountFreezeInfoScreen",
     module_name = "AccountFreezeInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

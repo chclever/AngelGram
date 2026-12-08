@@ -4,6 +4,7 @@ swift_library(
     name = "SavedTagNameAlertController",
     module_name = "SavedTagNameAlertController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "GlobalControlPanelsContext",
     module_name = "GlobalControlPanelsContext",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

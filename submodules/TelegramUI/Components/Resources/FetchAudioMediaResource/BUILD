@@ -4,6 +4,7 @@ swift_library(
     name = "FetchAudioMediaResource",
     module_name = "FetchAudioMediaResource",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

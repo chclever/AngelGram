@@ -4,6 +4,7 @@ swift_library(
     name = "PeerTableCellComponent",
     module_name = "PeerTableCellComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

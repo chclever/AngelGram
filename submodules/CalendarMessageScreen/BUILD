@@ -4,6 +4,7 @@ swift_library(
     name = "CalendarMessageScreen",
     module_name = "CalendarMessageScreen",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

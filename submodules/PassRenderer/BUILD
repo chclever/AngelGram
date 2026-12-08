@@ -4,6 +4,7 @@ swift_library(
     name = "PassRenderer",
     module_name = "PassRenderer",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

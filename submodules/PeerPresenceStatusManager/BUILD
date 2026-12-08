@@ -4,6 +4,7 @@ swift_library(
     name = "PeerPresenceStatusManager",
     module_name = "PeerPresenceStatusManager",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "MapResourceToAvatarSizes",
     module_name = "MapResourceToAvatarSizes",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

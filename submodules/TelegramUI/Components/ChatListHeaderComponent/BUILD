@@ -4,6 +4,7 @@ swift_library(
     name = "ChatListHeaderComponent",
     module_name = "ChatListHeaderComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

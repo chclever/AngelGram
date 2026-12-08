@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMediaInputStickerGridItem",
     module_name = "ChatMediaInputStickerGridItem",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

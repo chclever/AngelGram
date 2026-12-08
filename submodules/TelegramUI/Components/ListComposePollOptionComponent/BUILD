@@ -4,6 +4,7 @@ swift_library(
     name = "ListComposePollOptionComponent",
     module_name = "ListComposePollOptionComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

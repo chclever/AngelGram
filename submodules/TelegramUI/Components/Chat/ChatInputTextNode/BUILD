@@ -4,6 +4,7 @@ swift_library(
     name = "ChatInputTextNode",
     module_name = "ChatInputTextNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

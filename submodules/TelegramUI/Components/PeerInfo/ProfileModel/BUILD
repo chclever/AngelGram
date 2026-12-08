@@ -6,6 +6,7 @@ swift_library(
     name = "ProfileModel",
     module_name = "ProfileModel",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -21,6 +22,7 @@ swift_library(
     name = "ProfileModelTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ProfileModel",

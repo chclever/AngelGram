@@ -4,6 +4,7 @@ swift_library(
     name = "VideoAnimationCache",
     module_name = "VideoAnimationCache",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

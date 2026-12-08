@@ -6,6 +6,7 @@ swift_library(
     name = "TabBarLayout",
     module_name = "TabBarLayout",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -22,6 +23,7 @@ swift_library(
     name = "TabBarLayoutTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TabBarLayout",

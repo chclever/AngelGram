@@ -4,6 +4,7 @@ swift_library(
     name = "NotificationPeerExceptionController",
     module_name = "NotificationPeerExceptionController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

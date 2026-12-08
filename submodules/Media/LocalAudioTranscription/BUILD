@@ -4,6 +4,7 @@ swift_library(
     name = "LocalAudioTranscription",
     module_name = "LocalAudioTranscription",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

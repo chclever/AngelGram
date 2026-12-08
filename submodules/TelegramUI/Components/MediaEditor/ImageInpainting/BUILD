@@ -4,6 +4,7 @@ swift_library(
     name = "ImageInpainting",
     module_name = "ImageInpainting",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-O",

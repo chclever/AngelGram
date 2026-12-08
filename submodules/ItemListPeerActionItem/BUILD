@@ -6,6 +6,7 @@ swift_library(
     name = "ItemListPeerActionItem",
     module_name = "ItemListPeerActionItem",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "ItemListPeerActionItemTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ItemListPeerActionItem",

@@ -4,6 +4,7 @@ swift_library(
     name = "BoostLevelIconComponent",
     module_name = "BoostLevelIconComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

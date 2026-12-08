@@ -6,6 +6,7 @@ swift_library(
     name = "TextFormat",
     module_name = "TextFormat",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "TextFormatTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TextFormat",

@@ -7,6 +7,7 @@ swift_library(
     name = "ChatOverscrollIslandLayout",
     module_name = "ChatOverscrollIslandLayout",
     srcs = glob([
+        "Layout/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -20,6 +21,7 @@ swift_library(
     name = "ChatOverscrollIsland",
     module_name = "ChatOverscrollIsland",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -43,6 +45,7 @@ swift_library(
     name = "ChatOverscrollIslandLayoutTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatOverscrollIslandLayout",

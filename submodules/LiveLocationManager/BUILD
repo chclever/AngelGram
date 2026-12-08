@@ -4,6 +4,7 @@ swift_library(
     name = "LiveLocationManager",
     module_name = "LiveLocationManager",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

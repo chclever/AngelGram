@@ -8,6 +8,7 @@ swift_library(
     name = "Display",
     module_name = "Display",
     srcs = glob([
+        "Source/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -29,6 +30,7 @@ swift_library(
     name = "DisplayTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ], exclude = [
         "Tests/AccessibilityCollectorTests.swift",
         "Tests/CollectionIndexAccessibilityTests.swift",

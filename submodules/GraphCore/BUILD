@@ -4,6 +4,7 @@ swift_library(
     name = "GraphCore",
     module_name = "GraphCore",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

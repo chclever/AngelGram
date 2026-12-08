@@ -6,6 +6,7 @@ swift_library(
     name = "ListTextFieldItemComponent",
     module_name = "ListTextFieldItemComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "ListTextFieldItemComponentTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ListTextFieldItemComponent",

@@ -4,6 +4,7 @@ swift_library(
     name = "ActionPanelComponent",
     module_name = "ActionPanelComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

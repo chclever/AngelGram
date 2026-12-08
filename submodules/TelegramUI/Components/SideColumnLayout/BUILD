@@ -6,6 +6,7 @@ swift_library(
     name = "SideColumnLayout",
     module_name = "SideColumnLayout",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -22,6 +23,7 @@ swift_library(
     name = "SideColumnLayoutTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":SideColumnLayout",

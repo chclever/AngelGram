@@ -4,6 +4,7 @@ swift_library(
     name = "AlertCheckComponent",
     module_name = "AlertCheckComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

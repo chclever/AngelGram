@@ -4,6 +4,7 @@ swift_library(
     name = "Tuples",
     module_name = "Tuples",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "UrlEscaping",
     module_name = "UrlEscaping",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

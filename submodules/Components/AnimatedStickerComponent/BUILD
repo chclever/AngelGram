@@ -4,6 +4,7 @@ swift_library(
     name = "AnimatedStickerComponent",
     module_name = "AnimatedStickerComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "PeerInfoPanes",
     module_name = "PeerInfoPanes",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

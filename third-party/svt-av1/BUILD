@@ -5,6 +5,13 @@ load("@rules_cc//cc:cc_test.bzl", "cc_test")
 # encoder library build needs. Built with its own CMake (static, Release in every configuration, RTC build).
 
 headers = [
+    "EbConfigMacros.h",
+    "EbDebugMacros.h",
+    "EbSvtAv1.h",
+    "EbSvtAv1Enc.h",
+    "EbSvtAv1ErrorCodes.h",
+    "EbSvtAv1Formats.h",
+    "EbSvtAv1Metadata.h",
 ]
 
 filegroup(

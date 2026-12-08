@@ -44,6 +44,7 @@ swift_library(
     name = "StoryPeerListComponent",
     module_name = "StoryPeerListComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

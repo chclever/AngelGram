@@ -4,6 +4,7 @@ swift_library(
     name = "ImageObjectSeparation",
     module_name = "ImageObjectSeparation",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

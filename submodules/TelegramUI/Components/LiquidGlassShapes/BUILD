@@ -44,6 +44,7 @@ swift_library(
     name = "LiquidGlassShapes",
     module_name = "LiquidGlassShapes",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

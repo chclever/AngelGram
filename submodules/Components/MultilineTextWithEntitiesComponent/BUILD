@@ -4,6 +4,7 @@ swift_library(
     name = "MultilineTextWithEntitiesComponent",
     module_name = "MultilineTextWithEntitiesComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

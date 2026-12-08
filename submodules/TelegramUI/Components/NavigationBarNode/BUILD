@@ -6,6 +6,7 @@ swift_library(
     name = "NavigationBarNode",
     module_name = "NavigationBarNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "NavigationBarNodeTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":NavigationBarNode",

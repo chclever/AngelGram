@@ -4,6 +4,7 @@ swift_library(
     name = "HexColor",
     module_name = "HexColor",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

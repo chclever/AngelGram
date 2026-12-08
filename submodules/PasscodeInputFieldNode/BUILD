@@ -4,6 +4,7 @@ swift_library(
     name = "PasscodeInputFieldNode",
     module_name = "PasscodeInputFieldNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

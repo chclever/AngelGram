@@ -4,6 +4,7 @@ swift_library(
     name = "MultiplexedVideoNode",
     module_name = "MultiplexedVideoNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "LottieComponentEmojiContent",
     module_name = "LottieComponentEmojiContent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

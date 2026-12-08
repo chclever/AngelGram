@@ -6,6 +6,7 @@ swift_library(
     name = "UniversalMediaPlayer",
     module_name = "UniversalMediaPlayer",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -35,6 +36,7 @@ swift_library(
     name = "UniversalMediaPlayerTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":UniversalMediaPlayer",

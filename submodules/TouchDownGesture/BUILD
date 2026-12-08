@@ -4,6 +4,7 @@ swift_library(
     name = "TouchDownGesture",
     module_name = "TouchDownGesture",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

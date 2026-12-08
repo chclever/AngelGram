@@ -35,6 +35,7 @@ filegroup(
 swift_library(
     name = "Lib",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     data = [
         ":AppResources",

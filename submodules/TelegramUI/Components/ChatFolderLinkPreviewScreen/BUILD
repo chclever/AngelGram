@@ -4,6 +4,7 @@ swift_library(
     name = "ChatFolderLinkPreviewScreen",
     module_name = "ChatFolderLinkPreviewScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

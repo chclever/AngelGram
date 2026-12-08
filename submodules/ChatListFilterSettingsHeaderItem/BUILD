@@ -4,6 +4,7 @@ swift_library(
     name = "ChatListFilterSettingsHeaderItem",
     module_name = "ChatListFilterSettingsHeaderItem",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "EditableTokenListNode",
     module_name = "EditableTokenListNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -30,6 +31,7 @@ swift_library(
     name = "EditableTokenListNodeTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":EditableTokenListNode",

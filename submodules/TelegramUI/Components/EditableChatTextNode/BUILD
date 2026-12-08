@@ -4,6 +4,7 @@ swift_library(
     name = "EditableChatTextNode",
     module_name = "EditableChatTextNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

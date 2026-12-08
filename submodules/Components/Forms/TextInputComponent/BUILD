@@ -4,6 +4,7 @@ swift_library(
     name = "TextInputComponent",
     module_name = "TextInputComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

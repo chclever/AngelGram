@@ -45,6 +45,7 @@ swift_library(
     name = "MetalEngine",
     module_name = "MetalEngine",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "ChatInterfaceState",
     module_name = "ChatInterfaceState",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "ChatInterfaceStateTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatInterfaceState",

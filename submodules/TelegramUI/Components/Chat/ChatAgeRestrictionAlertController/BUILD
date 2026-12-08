@@ -4,6 +4,7 @@ swift_library(
     name = "ChatAgeRestrictionAlertController",
     module_name = "ChatAgeRestrictionAlertController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

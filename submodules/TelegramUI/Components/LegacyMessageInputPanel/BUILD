@@ -6,6 +6,7 @@ swift_library(
     name = "LegacyMessageInputPanel",
     module_name = "LegacyMessageInputPanel",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -40,6 +41,7 @@ swift_library(
     name = "LegacyMessageInputPanelTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":LegacyMessageInputPanel",

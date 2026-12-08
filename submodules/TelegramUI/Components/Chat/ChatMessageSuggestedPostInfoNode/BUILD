@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageSuggestedPostInfoNode",
     module_name = "ChatMessageSuggestedPostInfoNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

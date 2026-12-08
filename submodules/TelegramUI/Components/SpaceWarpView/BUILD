@@ -4,6 +4,7 @@ swift_library(
     name = "SpaceWarpView",
     module_name = "SpaceWarpView",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ItemListPeerItem",
     module_name = "ItemListPeerItem",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

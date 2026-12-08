@@ -6,6 +6,7 @@ swift_library(
     name = "NavigationExpansionTransition",
     module_name = "NavigationExpansionTransition",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,6 +26,7 @@ swift_library(
     name = "NavigationExpansionTransitionTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":NavigationExpansionTransition",

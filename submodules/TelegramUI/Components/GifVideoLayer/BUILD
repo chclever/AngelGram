@@ -4,6 +4,7 @@ swift_library(
     name = "GifVideoLayer",
     module_name = "GifVideoLayer",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

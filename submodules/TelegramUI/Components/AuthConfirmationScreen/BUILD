@@ -4,6 +4,7 @@ swift_library(
     name = "AuthConfirmationScreen",
     module_name = "AuthConfirmationScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

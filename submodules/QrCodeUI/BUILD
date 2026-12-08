@@ -4,6 +4,7 @@ swift_library(
     name = "QrCodeUI",
     module_name = "QrCodeUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -44,6 +44,7 @@ swift_library(
     name = "CameraNeo",
     module_name = "CameraNeo",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

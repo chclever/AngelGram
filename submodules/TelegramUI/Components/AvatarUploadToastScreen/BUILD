@@ -4,6 +4,7 @@ swift_library(
     name = "AvatarUploadToastScreen",
     module_name = "AvatarUploadToastScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

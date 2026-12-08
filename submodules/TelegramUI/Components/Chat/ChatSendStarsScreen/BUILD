@@ -6,6 +6,7 @@ swift_library(
     name = "ChatSendStarsScreen",
     module_name = "ChatSendStarsScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -49,6 +50,7 @@ swift_library(
     name = "ChatSendStarsScreenTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatSendStarsScreen",

@@ -8,6 +8,7 @@ swift_library(
     name = "AudioFeatureExtraction",
     module_name = "AudioFeatureExtraction",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-O",

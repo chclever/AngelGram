@@ -4,6 +4,7 @@ swift_library(
     name = "PeerInfoVisualMediaPaneNode",
     module_name = "PeerInfoVisualMediaPaneNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "SettingsModel",
     module_name = "SettingsModel",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -22,6 +23,7 @@ swift_library(
 swift_test(
     name = "SettingsModelTests",
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

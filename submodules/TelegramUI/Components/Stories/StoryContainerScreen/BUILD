@@ -6,6 +6,7 @@ swift_library(
     name = "StoryContainerScreen",
     module_name = "StoryContainerScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -130,6 +131,7 @@ swift_library(
     name = "StoryContainerScreenTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":StoryContainerScreen",

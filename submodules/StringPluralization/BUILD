@@ -4,6 +4,7 @@ swift_library(
     name = "StringPluralization",
     module_name = "StringPluralization",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

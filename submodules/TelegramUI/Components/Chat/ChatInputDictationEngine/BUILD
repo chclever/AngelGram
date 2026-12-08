@@ -8,6 +8,7 @@ swift_library(
     name = "ChatInputDictationEngine",
     module_name = "ChatInputDictationEngine",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -33,6 +34,7 @@ swift_test(
     # the 300 s limit; alone the suite passes in ~110 s.
     tags = ["exclusive"],
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

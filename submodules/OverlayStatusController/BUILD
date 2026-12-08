@@ -12,6 +12,7 @@ swift_library(
     name = "OverlayStatusController",
     module_name = "OverlayStatusController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

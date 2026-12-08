@@ -4,6 +4,7 @@ swift_library(
     name = "SwitchComponent",
     module_name = "SwitchComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -5,8 +5,10 @@ objc_library(
     enable_modules = True,
     module_name = "CpuProfiler",
     srcs = glob([
+        "Sources/*.mm",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

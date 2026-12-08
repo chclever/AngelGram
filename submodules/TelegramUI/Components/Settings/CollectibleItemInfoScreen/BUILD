@@ -4,6 +4,7 @@ swift_library(
     name = "CollectibleItemInfoScreen",
     module_name = "CollectibleItemInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

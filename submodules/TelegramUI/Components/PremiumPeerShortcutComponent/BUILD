@@ -4,6 +4,7 @@ swift_library(
     name = "PremiumPeerShortcutComponent",
     module_name = "PremiumPeerShortcutComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

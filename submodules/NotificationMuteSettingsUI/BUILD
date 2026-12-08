@@ -4,6 +4,7 @@ swift_library(
     name = "NotificationMuteSettingsUI",
     module_name = "NotificationMuteSettingsUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

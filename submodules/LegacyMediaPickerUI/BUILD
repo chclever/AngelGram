@@ -6,6 +6,7 @@ swift_library(
     name = "LegacyMediaPickerUI",
     module_name = "LegacyMediaPickerUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -44,6 +45,7 @@ swift_library(
     name = "LegacyMediaPickerUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":LegacyMediaPickerUI",

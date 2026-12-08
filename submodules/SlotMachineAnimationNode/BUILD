@@ -4,6 +4,7 @@ swift_library(
     name = "SlotMachineAnimationNode",
     module_name = "SlotMachineAnimationNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

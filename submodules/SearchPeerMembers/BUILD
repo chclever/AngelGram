@@ -4,6 +4,7 @@ swift_library(
     name = "SearchPeerMembers",
     module_name = "SearchPeerMembers",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

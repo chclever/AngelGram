@@ -6,11 +6,14 @@ objc_library(
     enable_modules = True,
     module_name = "BuildConfigExtra",
     srcs = glob([
+        "Sources/**/*.m",
+        "Sources/**/*.h",
     ], allow_empty=True),
     copts = [
         "-Werror",
     ],
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

@@ -7,6 +7,7 @@ objc_library(
     module_name = "EncryptionProvider",
     srcs = [],
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

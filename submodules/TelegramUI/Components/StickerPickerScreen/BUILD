@@ -4,6 +4,7 @@ swift_library(
     name = "StickerPickerScreen",
     module_name = "StickerPickerScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

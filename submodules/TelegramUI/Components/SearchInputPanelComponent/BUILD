@@ -4,6 +4,7 @@ swift_library(
     name = "SearchInputPanelComponent",
     module_name = "SearchInputPanelComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

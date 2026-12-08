@@ -6,6 +6,7 @@ swift_library(
     name = "TranslateUI",
     module_name = "TranslateUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -51,6 +52,7 @@ swift_library(
     name = "TranslateUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TranslateUI",

@@ -4,6 +4,7 @@ swift_library(
     name = "GiftItemComponent",
     module_name = "GiftItemComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

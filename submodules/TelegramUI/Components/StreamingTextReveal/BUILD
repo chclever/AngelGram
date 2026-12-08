@@ -4,6 +4,7 @@ swift_library(
     name = "StreamingTextReveal",
     module_name = "StreamingTextReveal",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ChatPanelsComponent",
     module_name = "ChatPanelsComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

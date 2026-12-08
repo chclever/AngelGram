@@ -4,6 +4,7 @@ swift_library(
     name = "ConfettiEffect",
     module_name = "ConfettiEffect",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

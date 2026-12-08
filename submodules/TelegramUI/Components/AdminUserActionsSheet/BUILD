@@ -4,6 +4,7 @@ swift_library(
     name = "AdminUserActionsSheet",
     module_name = "AdminUserActionsSheet",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "TextLoadingEffect",
     module_name = "TextLoadingEffect",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

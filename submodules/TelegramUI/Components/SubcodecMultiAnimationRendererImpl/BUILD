@@ -4,6 +4,7 @@ swift_library(
     name = "SubcodecMultiAnimationRendererImpl",
     module_name = "SubcodecMultiAnimationRendererImpl",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

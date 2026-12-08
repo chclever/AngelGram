@@ -4,6 +4,7 @@ swift_library(
     name = "SwipeToDismissGesture",
     module_name = "SwipeToDismissGesture",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

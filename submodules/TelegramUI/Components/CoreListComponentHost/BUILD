@@ -6,6 +6,7 @@ swift_library(
     name = "CoreListComponentHost",
     module_name = "CoreListComponentHost",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -24,6 +25,7 @@ swift_library(
     name = "CoreListComponentHostTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":CoreListComponentHost",

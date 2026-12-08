@@ -6,8 +6,12 @@ objc_library(
     enable_modules = True,
     module_name = "ZipArchive",
     srcs = glob([
+        "Sources/*.m",
+        "Sources/minizip/*.h",
+        "Sources/minizip/*.c",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
       "PublicHeaders",

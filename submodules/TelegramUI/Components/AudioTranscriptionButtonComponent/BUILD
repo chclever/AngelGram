@@ -4,6 +4,7 @@ swift_library(
     name = "AudioTranscriptionButtonComponent",
     module_name = "AudioTranscriptionButtonComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

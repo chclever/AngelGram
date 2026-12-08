@@ -4,6 +4,7 @@ swift_library(
     name = "TopMessageReactions",
     module_name = "TopMessageReactions",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

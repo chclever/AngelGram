@@ -4,6 +4,7 @@ swift_library(
     name = "EdgeEffect",
     module_name = "EdgeEffect",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

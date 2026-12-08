@@ -4,6 +4,7 @@ swift_library(
     name = "AuthorizationUI",
     module_name = "AuthorizationUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

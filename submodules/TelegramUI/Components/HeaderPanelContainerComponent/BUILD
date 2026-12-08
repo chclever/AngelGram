@@ -4,6 +4,7 @@ swift_library(
     name = "HeaderPanelContainerComponent",
     module_name = "HeaderPanelContainerComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

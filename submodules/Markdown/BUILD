@@ -4,6 +4,7 @@ swift_library(
     name = "Markdown",
     module_name = "Markdown",
     srcs = glob([
+        "Source/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

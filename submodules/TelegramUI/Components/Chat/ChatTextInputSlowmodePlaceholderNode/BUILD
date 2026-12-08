@@ -4,6 +4,7 @@ swift_library(
     name = "ChatTextInputSlowmodePlaceholderNode",
     module_name = "ChatTextInputSlowmodePlaceholderNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

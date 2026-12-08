@@ -4,6 +4,7 @@ swift_library(
     name = "ForwardAccessoryPanelNode",
     module_name = "ForwardAccessoryPanelNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

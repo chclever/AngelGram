@@ -10,6 +10,10 @@ exports_files(["runtime_lean_exports.txt"])
 cc_library(
     name = "libuv",
     srcs = glob([
+        "libuv/src/*.c",
+        "libuv/src/*.h",
+        "libuv/src/unix/*.c",
+        "libuv/src/unix/*.h",
     ]),
     hdrs = glob(["libuv/include/**/*.h"]),
     includes = ["libuv/include"],
@@ -33,6 +37,9 @@ cc_library(
     # static.c includes the rest of the allocator's sources; they are inputs, not compiled on their own.
     srcs = ["mimalloc/lean_static.cpp"],
     additional_compiler_inputs = glob([
+        "mimalloc/src/**/*.c",
+        "mimalloc/src/**/*.h",
+        "mimalloc/include/**/*.h",
     ]),
     copts = [
         "-std=c++20",
@@ -50,6 +57,9 @@ cc_library(
 cc_library(
     name = "lean_runtime",
     srcs = glob([
+        "lean/runtime/**/*.cpp",
+        "lean/runtime/**/*.h",
+        "lean/util/*.h",
     ]) + ["lean/githash.h"],
     hdrs = glob(["lean/include/lean/*.h"]),
     includes = ["lean/include"],

@@ -4,6 +4,7 @@ swift_library(
     name = "InstantVideoRadialStatusNode",
     module_name = "InstantVideoRadialStatusNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "OldChannelsController",
     module_name = "OldChannelsController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "RichTextEditorMessageConversion",
     module_name = "RichTextEditorMessageConversion",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -24,6 +25,7 @@ swift_library(
     name = "RichTextEditorMessageConversionTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":RichTextEditorMessageConversion",

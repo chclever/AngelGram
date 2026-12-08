@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageDeliveryFailedNode",
     module_name = "ChatMessageDeliveryFailedNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

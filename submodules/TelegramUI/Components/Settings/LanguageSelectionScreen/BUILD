@@ -4,6 +4,7 @@ swift_library(
     name = "LanguageSelectionScreen",
     module_name = "LanguageSelectionScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

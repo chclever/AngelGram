@@ -4,6 +4,7 @@ swift_library(
     name = "ContextMenuScreen",
     module_name = "ContextMenuScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

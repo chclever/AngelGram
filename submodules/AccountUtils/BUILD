@@ -4,6 +4,7 @@ swift_library(
     name = "AccountUtils",
     module_name = "AccountUtils",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

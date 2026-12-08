@@ -3,6 +3,7 @@ load("@rules_cc//cc:objc_library.bzl", "objc_library")
 load("//build-system/bazel-utils:unique_directories.bzl", "unique_directories")
 
 private_headers = glob([
+    "Sources/**/*.h",
 ])
 
 objc_library(
@@ -10,8 +11,11 @@ objc_library(
     enable_modules = True,
     module_name = "RMIntro",
     srcs = glob([
+        "Sources/**/*.m",
+        "Sources/**/*.c",
     ]) + private_headers,
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

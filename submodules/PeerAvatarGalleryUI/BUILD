@@ -6,6 +6,7 @@ swift_library(
     name = "PeerAvatarGalleryUI",
     module_name = "PeerAvatarGalleryUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -40,6 +41,7 @@ swift_library(
     name = "PeerAvatarGalleryUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":PeerAvatarGalleryUI",

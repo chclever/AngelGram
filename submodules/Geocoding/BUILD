@@ -4,6 +4,7 @@ swift_library(
     name = "Geocoding",
     module_name = "Geocoding",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

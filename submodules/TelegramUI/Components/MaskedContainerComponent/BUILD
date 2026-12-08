@@ -4,6 +4,7 @@ swift_library(
     name = "MaskedContainerComponent",
     module_name = "MaskedContainerComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

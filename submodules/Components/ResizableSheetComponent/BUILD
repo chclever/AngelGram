@@ -4,6 +4,7 @@ swift_library(
     name = "ResizableSheetComponent",
     module_name = "ResizableSheetComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

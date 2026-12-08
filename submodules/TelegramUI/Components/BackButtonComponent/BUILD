@@ -4,6 +4,7 @@ swift_library(
     name = "BackButtonComponent",
     module_name = "BackButtonComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

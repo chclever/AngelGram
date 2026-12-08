@@ -4,6 +4,7 @@ swift_library(
     name = "NavigationStackComponent",
     module_name = "NavigationStackComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

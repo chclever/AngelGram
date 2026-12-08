@@ -4,6 +4,7 @@ swift_library(
     name = "AudioTranscriptionPendingIndicatorComponent",
     module_name = "AudioTranscriptionPendingIndicatorComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

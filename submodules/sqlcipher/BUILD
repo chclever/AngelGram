@@ -2,6 +2,7 @@
 load("@rules_cc//cc:objc_library.bzl", "objc_library")
 
 public_headers = glob([
+    "PublicHeaders/**/*.h",
 ])
 
 objc_library(
@@ -9,6 +10,8 @@ objc_library(
     enable_modules = True,
     module_name = "sqlcipher",
     srcs = glob([
+        "Sources/*.c",
+        "Sources/*.h",
     ], exclude = public_headers, allow_empty=True),
     hdrs = public_headers,
     includes = [

@@ -6,6 +6,7 @@ swift_library(
     name = "ChatCompanion",
     module_name = "ChatCompanion",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -24,6 +25,7 @@ swift_library(
     name = "ChatCompanionTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatCompanion",

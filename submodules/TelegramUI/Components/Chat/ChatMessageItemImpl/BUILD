@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageItemImpl",
     module_name = "ChatMessageItemImpl",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

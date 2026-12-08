@@ -4,6 +4,7 @@ swift_library(
     name = "StickerPeekUI",
     module_name = "StickerPeekUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

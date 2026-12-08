@@ -6,6 +6,7 @@ swift_library(
     name = "UndoUI",
     module_name = "UndoUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -45,6 +46,7 @@ swift_library(
     name = "UndoUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":UndoUI",

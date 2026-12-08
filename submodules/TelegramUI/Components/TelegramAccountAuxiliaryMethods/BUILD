@@ -4,6 +4,7 @@ swift_library(
     name = "TelegramAccountAuxiliaryMethods",
     module_name = "TelegramAccountAuxiliaryMethods",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

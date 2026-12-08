@@ -4,6 +4,7 @@ swift_library(
     name = "AdsInfoScreen",
     module_name = "AdsInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

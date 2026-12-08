@@ -4,6 +4,7 @@ swift_library(
     name = "StickerPackEditTitleController",
     module_name = "StickerPackEditTitleController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

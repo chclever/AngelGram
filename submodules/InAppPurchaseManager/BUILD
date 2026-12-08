@@ -4,6 +4,7 @@ swift_library(
     name = "InAppPurchaseManager",
     module_name = "InAppPurchaseManager",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

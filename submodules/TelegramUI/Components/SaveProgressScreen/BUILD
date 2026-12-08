@@ -4,6 +4,7 @@ swift_library(
     name = "SaveProgressScreen",
     module_name = "SaveProgressScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

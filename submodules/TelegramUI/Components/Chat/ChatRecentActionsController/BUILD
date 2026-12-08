@@ -4,6 +4,7 @@ swift_library(
     name = "ChatRecentActionsController",
     module_name = "ChatRecentActionsController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

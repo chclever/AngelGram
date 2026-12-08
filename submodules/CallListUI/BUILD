@@ -4,6 +4,7 @@ swift_library(
     name = "CallListUI",
     module_name = "CallListUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

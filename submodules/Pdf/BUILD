@@ -4,6 +4,7 @@ swift_library(
     name = "Pdf",
     module_name = "Pdf",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ThemeAccentColorScreen",
     module_name = "ThemeAccentColorScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

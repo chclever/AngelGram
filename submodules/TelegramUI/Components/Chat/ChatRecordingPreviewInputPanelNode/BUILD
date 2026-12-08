@@ -4,6 +4,7 @@ swift_library(
     name = "ChatRecordingPreviewInputPanelNode",
     module_name = "ChatRecordingPreviewInputPanelNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

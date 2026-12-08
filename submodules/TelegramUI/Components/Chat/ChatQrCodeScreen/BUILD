@@ -4,6 +4,7 @@ swift_library(
     name = "ChatQrCodeScreen",
     module_name = "ChatQrCodeScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

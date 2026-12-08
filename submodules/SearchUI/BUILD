@@ -4,6 +4,7 @@ swift_library(
     name = "SearchUI",
     module_name = "SearchUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ChatRankInfoScreen",
     module_name = "ChatRankInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

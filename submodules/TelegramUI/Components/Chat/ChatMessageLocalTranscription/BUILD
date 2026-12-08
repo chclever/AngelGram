@@ -7,6 +7,7 @@ swift_library(
     name = "ChatMessageLocalTranscription",
     module_name = "ChatMessageLocalTranscription",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

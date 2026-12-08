@@ -4,6 +4,7 @@ swift_library(
     name = "ImageCompression",
     module_name = "ImageCompression",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

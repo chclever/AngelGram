@@ -4,6 +4,7 @@ swift_library(
     name = "PremiumLockButtonSubtitleComponent",
     module_name = "PremiumLockButtonSubtitleComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

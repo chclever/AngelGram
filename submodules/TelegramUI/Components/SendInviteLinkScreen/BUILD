@@ -4,6 +4,7 @@ swift_library(
     name = "SendInviteLinkScreen",
     module_name = "SendInviteLinkScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

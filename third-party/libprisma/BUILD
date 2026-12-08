@@ -47,8 +47,15 @@ objc_library(
     enable_modules = True,
     module_name = "libprisma",
     srcs = glob([
+        "Sources/**/*.c",
+        "Sources/**/*.cpp",
+        "Sources/**/*.m",
+        "Sources/**/*.mm",
+        "Sources/**/*.h",
+        "Sources/**/*.hpp",
     ], allow_empty=True),
     hdrs = glob([
+        "include/libprisma/*.h",
     ]),
     includes = [
         "include",

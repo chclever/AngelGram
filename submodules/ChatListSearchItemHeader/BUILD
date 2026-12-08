@@ -4,6 +4,7 @@ swift_library(
     name = "ChatListSearchItemHeader",
     module_name = "ChatListSearchItemHeader",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

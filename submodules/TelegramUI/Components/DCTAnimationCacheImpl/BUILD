@@ -4,6 +4,7 @@ swift_library(
     name = "DCTAnimationCacheImpl",
     module_name = "DCTAnimationCacheImpl",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

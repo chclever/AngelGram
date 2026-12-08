@@ -4,6 +4,7 @@ swift_library(
     name = "ChatHistorySearchContainerNode",
     module_name = "ChatHistorySearchContainerNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

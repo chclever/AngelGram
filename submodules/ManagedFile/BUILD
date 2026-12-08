@@ -4,6 +4,7 @@ swift_library(
     name = "ManagedFile",
     module_name = "ManagedFile",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

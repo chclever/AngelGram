@@ -9,6 +9,7 @@ swift_library(
     name = "ReactionContextGeometry",
     module_name = "ReactionContextGeometry",
     srcs = glob([
+        "Geometry/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -22,6 +23,7 @@ swift_library(
     name = "ReactionSelectionNode",
     module_name = "ReactionSelectionNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -68,6 +70,7 @@ swift_library(
     name = "ReactionContextGeometryTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ReactionContextGeometry",

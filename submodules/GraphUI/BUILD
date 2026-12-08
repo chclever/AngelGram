@@ -4,6 +4,7 @@ swift_library(
     name = "GraphUI",
     module_name = "GraphUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

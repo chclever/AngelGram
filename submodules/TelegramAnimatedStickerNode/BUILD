@@ -4,6 +4,7 @@ swift_library(
     name = "TelegramAnimatedStickerNode",
     module_name = "TelegramAnimatedStickerNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

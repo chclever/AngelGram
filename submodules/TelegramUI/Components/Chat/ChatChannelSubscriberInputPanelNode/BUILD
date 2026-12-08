@@ -4,6 +4,7 @@ swift_library(
     name = "ChatChannelSubscriberInputPanelNode",
     module_name = "ChatChannelSubscriberInputPanelNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

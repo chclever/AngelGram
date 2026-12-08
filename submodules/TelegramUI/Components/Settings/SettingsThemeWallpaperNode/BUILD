@@ -4,6 +4,7 @@ swift_library(
     name = "SettingsThemeWallpaperNode",
     module_name = "SettingsThemeWallpaperNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

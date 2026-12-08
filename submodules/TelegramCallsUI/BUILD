@@ -46,6 +46,7 @@ swift_library(
     name = "TelegramCallsUI",
     module_name = "TelegramCallsUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -154,6 +155,7 @@ swift_library(
     name = "TelegramCallsUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TelegramCallsUI",

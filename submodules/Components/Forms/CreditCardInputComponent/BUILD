@@ -4,6 +4,7 @@ swift_library(
     name = "CreditCardInputComponent",
     module_name = "CreditCardInputComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

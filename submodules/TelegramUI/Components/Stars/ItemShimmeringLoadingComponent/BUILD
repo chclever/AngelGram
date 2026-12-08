@@ -4,6 +4,7 @@ swift_library(
     name = "ItemShimmeringLoadingComponent",
     module_name = "ItemShimmeringLoadingComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

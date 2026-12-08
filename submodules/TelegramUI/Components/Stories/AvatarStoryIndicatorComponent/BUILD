@@ -4,6 +4,7 @@ swift_library(
     name = "AvatarStoryIndicatorComponent",
     module_name = "AvatarStoryIndicatorComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

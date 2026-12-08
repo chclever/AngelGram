@@ -4,6 +4,7 @@ swift_library(
     name = "JoinSubjectScreen",
     module_name = "JoinSubjectScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

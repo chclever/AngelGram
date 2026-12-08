@@ -4,6 +4,7 @@ swift_library(
     name = "TemporaryCachedPeerDataManager",
     module_name = "TemporaryCachedPeerDataManager",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

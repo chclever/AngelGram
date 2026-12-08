@@ -6,6 +6,7 @@ swift_library(
     name = "ChatControllerInteraction",
     module_name = "ChatControllerInteraction",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -37,6 +38,7 @@ swift_library(
     name = "ChatControllerInteractionTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatControllerInteraction",

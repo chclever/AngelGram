@@ -4,6 +4,7 @@ swift_library(
     name = "WebsiteType",
     module_name = "WebsiteType",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

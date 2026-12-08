@@ -4,6 +4,7 @@ swift_library(
     name = "ChatInlineSearchResultsListComponent",
     module_name = "ChatInlineSearchResultsListComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

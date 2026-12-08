@@ -6,8 +6,12 @@ objc_library(
     enable_modules = True,
     module_name = "LegacyImpl",
     srcs = glob([
+        "Sources/**/*.m",
+        "Sources/**/*.c",
+        "Sources/**/*.h",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

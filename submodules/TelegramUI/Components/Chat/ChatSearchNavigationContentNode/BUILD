@@ -4,6 +4,7 @@ swift_library(
     name = "ChatSearchNavigationContentNode",
     module_name = "ChatSearchNavigationContentNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

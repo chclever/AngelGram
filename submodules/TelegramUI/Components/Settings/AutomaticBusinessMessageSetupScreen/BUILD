@@ -4,6 +4,7 @@ swift_library(
     name = "AutomaticBusinessMessageSetupScreen",
     module_name = "AutomaticBusinessMessageSetupScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "BatchVideoRendering",
     module_name = "BatchVideoRendering",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ChatTextInputAudioRecordingTimeNode",
     module_name = "ChatTextInputAudioRecordingTimeNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

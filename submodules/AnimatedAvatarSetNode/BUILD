@@ -4,6 +4,7 @@ swift_library(
     name = "AnimatedAvatarSetNode",
     module_name = "AnimatedAvatarSetNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "StorageUsageScreen",
     module_name = "StorageUsageScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

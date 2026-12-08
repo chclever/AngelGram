@@ -30,8 +30,11 @@ replace_symbol_list = [
 cc_library(
     name = "rnnoise",
     srcs = glob([
+        "Sources/*.c",
+        "Sources/*.h",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
       "PublicHeaders",

@@ -4,6 +4,7 @@ swift_library(
     name = "PlatformRestrictionMatching",
     module_name = "PlatformRestrictionMatching",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

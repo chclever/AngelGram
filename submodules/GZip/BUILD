@@ -6,8 +6,10 @@ objc_library(
     enable_modules = True,
     module_name = "GZip",
     srcs = glob([
+        "Sources/**/*.m",
     ]),
     hdrs = glob([
+        "Sources/**/*.h",
     ]),
     includes = [
         "Sources",

@@ -4,6 +4,7 @@ swift_library(
     name = "ComposeTodoScreen",
     module_name = "ComposeTodoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ChatTextLinkEditUI",
     module_name = "ChatTextLinkEditUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

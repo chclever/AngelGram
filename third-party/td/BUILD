@@ -7,6 +7,8 @@ load(
 )
 
 headers = [
+    "td/e2e/e2e_api.h",
+    "td/e2e/e2e_errors.h",
 ]
 
 libs = [
@@ -128,8 +130,12 @@ objc_library(
     module_name = "TdBinding",
     enable_modules = True,
     srcs = glob([
+        "TdBinding/Sources/**/*.m",
+        "TdBinding/Sources/**/*.mm",
+        "TdBinding/Sources/**/*.h",
     ], allow_empty=True),
     hdrs = glob([
+        "TdBinding/Public/**/*.h",
     ]),
     copts = [
         "-Werror",

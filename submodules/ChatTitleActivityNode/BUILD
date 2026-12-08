@@ -4,6 +4,7 @@ swift_library(
     name = "ChatTitleActivityNode",
     module_name = "ChatTitleActivityNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "Speak",
     module_name = "Speak",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "MusicAlbumArtResources",
     module_name = "MusicAlbumArtResources",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

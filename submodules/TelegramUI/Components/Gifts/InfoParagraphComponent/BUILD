@@ -4,6 +4,7 @@ swift_library(
     name = "InfoParagraphComponent",
     module_name = "InfoParagraphComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

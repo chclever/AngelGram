@@ -4,6 +4,7 @@ swift_library(
     name = "GiftUnpinScreen",
     module_name = "GiftUnpinScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

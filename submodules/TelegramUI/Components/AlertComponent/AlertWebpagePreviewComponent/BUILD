@@ -4,6 +4,7 @@ swift_library(
     name = "AlertWebpagePreviewComponent",
     module_name = "AlertWebpagePreviewComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

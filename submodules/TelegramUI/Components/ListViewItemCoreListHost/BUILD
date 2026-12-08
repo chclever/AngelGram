@@ -6,6 +6,7 @@ swift_library(
     name = "ListViewItemCoreListHost",
     module_name = "ListViewItemCoreListHost",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "ListViewItemCoreListHostTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ListViewItemCoreListHost",

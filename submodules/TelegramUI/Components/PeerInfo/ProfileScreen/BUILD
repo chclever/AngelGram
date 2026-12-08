@@ -46,6 +46,7 @@ swift_library(
     name = "ProfileScreen",
     module_name = "ProfileScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -221,6 +222,7 @@ swift_library(
         "Sources/ProfileCardResampleCache.swift",
         "Sources/ProfileCardColorCache.swift",
     ] + glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         "//submodules/TelegramUI/Components/CoreList",

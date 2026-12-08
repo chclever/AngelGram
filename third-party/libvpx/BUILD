@@ -2,6 +2,18 @@
 load("@rules_cc//cc:cc_library.bzl", "cc_library")
 
 headers = [
+    "vp8.h",
+    "vp8cx.h",
+    "vp8dx.h",
+    "vpx_codec.h",
+    "vpx_decoder.h",
+    "vpx_encoder.h",
+    "vpx_frame_buffer.h",
+    "vpx_image.h",
+    "vpx_integer.h",
+    "vpx_version.h",
+    "vpx_ext_ratectrl.h",
+    "vpx_tpl.h",
 ]
 
 libs = [

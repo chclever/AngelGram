@@ -4,6 +4,7 @@ swift_library(
     name = "ChatSendMessageActionUI",
     module_name = "ChatSendMessageActionUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

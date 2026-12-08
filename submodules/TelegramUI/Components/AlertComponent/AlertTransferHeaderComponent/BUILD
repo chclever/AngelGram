@@ -4,6 +4,7 @@ swift_library(
     name = "AlertTransferHeaderComponent",
     module_name = "AlertTransferHeaderComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -52,6 +52,7 @@ swift_library(
     name = "PremiumUI",
     module_name = "PremiumUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

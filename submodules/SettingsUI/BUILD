@@ -6,6 +6,7 @@ swift_library(
     name = "SettingsUI",
     module_name = "SettingsUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -160,6 +161,7 @@ swift_library(
     name = "SettingsUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":SettingsUI",

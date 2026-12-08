@@ -4,6 +4,7 @@ swift_library(
     name = "TextNodeWithEntities",
     module_name = "TextNodeWithEntities",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

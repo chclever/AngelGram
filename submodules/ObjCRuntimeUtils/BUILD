@@ -6,8 +6,10 @@ objc_library(
     enable_modules = True,
     module_name = "ObjCRuntimeUtils",
     srcs = glob([
+        "Source/ObjCRuntimeUtils/*.m",
     ]),
     hdrs = glob([
+        "Source/ObjCRuntimeUtils/*.h",
     ]),
     includes = [
       "Source",

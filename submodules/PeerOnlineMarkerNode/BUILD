@@ -4,6 +4,7 @@ swift_library(
     name = "PeerOnlineMarkerNode",
     module_name = "PeerOnlineMarkerNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

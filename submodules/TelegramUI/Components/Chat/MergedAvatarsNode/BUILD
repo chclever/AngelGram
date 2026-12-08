@@ -4,6 +4,7 @@ swift_library(
     name = "MergedAvatarsNode",
     module_name = "MergedAvatarsNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

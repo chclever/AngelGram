@@ -6,6 +6,7 @@ swift_library(
     name = "AuthorizationUtils",
     module_name = "AuthorizationUtils",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -27,6 +28,7 @@ swift_library(
     name = "AuthorizationUtilsTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":AuthorizationUtils",

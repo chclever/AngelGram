@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageTransitionNode",
     module_name = "ChatMessageTransitionNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

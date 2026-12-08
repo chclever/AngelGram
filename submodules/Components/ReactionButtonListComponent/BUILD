@@ -4,6 +4,7 @@ swift_library(
     name = "ReactionButtonListComponent",
     module_name = "ReactionButtonListComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

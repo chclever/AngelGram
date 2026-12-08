@@ -158,6 +158,8 @@ genrule(
             --outData=$(location GeneratedPresentationStrings/Resources/PresentationStrings.data) \\
     ''',
     outs = [
+        "GeneratedPresentationStrings/PublicHeaders/PresentationStrings/PresentationStrings.h",
+        "GeneratedPresentationStrings/Sources/PresentationStrings.m",
         "GeneratedPresentationStrings/Resources/PresentationStrings.data",
     ],
     # //Tests/ComposerHarness bundles the .data output. `-[_PresentationStrings
@@ -204,8 +206,10 @@ objc_library(
     enable_modules = True,
     module_name = "PresentationStrings",
     srcs = [
+        "GeneratedPresentationStrings/Sources/PresentationStrings.m",
     ],
     hdrs = [
+        "GeneratedPresentationStrings/PublicHeaders/PresentationStrings/PresentationStrings.h",
     ],
     includes = [
         "GeneratedPresentationStrings/PublicHeaders",
@@ -1150,6 +1154,7 @@ swift_library(
     name = "ShareExtensionLib",
     module_name = "ShareExtensionLib",
     srcs = glob([
+        "Share/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -1249,6 +1254,7 @@ swift_library(
     name = "NotificationContentExtensionLib",
     module_name = "NotificationContentExtensionLib",
     srcs = glob([
+        "NotificationContent/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -1344,6 +1350,7 @@ swift_library(
     name = "WidgetExtensionLib",
     module_name = "WidgetExtensionLib",
     srcs = glob([
+        "WidgetKitWidget/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -1369,6 +1376,7 @@ swift_library(
     name = "WidgetExtensionTestsLib",
     testonly = True,
     srcs = glob([
+        "WidgetKitWidgetTests/**/*.swift",
     ]),
     deps = [
         ":WidgetExtensionLib",
@@ -1515,6 +1523,7 @@ swift_library(
     name = "IntentsExtensionLib",
     module_name = "IntentsExtensionLib",
     srcs = glob([
+        "SiriIntents/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -1542,6 +1551,7 @@ swift_library(
     name = "IntentsExtensionTestsLib",
     testonly = True,
     srcs = glob([
+        "SiriIntentsTests/**/*.swift",
     ]),
     deps = [
         ":IntentsExtensionLib",
@@ -1651,6 +1661,7 @@ swift_library(
     name = "BroadcastUploadExtensionLib",
     module_name = "BroadcastUploadExtensionLib",
     srcs = glob([
+        "BroadcastUpload/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

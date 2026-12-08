@@ -4,6 +4,7 @@ swift_library(
     name = "ChatListSearchRecentPeersNode",
     module_name = "ChatListSearchRecentPeersNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

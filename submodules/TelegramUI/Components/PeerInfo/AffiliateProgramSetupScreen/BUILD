@@ -4,6 +4,7 @@ swift_library(
     name = "AffiliateProgramSetupScreen",
     module_name = "AffiliateProgramSetupScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

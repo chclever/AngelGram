@@ -4,6 +4,7 @@ swift_library(
     name = "BusinessHoursSetupScreen",
     module_name = "BusinessHoursSetupScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

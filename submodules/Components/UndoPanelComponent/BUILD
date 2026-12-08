@@ -4,6 +4,7 @@ swift_library(
     name = "UndoPanelComponent",
     module_name = "UndoPanelComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

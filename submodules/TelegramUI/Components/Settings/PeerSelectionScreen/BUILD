@@ -4,6 +4,7 @@ swift_library(
     name = "PeerSelectionScreen",
     module_name = "PeerSelectionScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

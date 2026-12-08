@@ -17,6 +17,7 @@ objc_library(
     module_name = "BuildConfig",
     enable_modules = True,
     srcs = glob([
+        "Sources/*.m",
     ]),
     copts = [
         "-Werror",
@@ -30,6 +31,7 @@ objc_library(
         "-DAPP_CONFIG_IS_SIRI_ENABLED={}".format("true" if telegram_enable_siri else "false"),
     ],
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

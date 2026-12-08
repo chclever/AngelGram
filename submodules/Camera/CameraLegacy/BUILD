@@ -4,6 +4,7 @@ swift_library(
     name = "CameraLegacy",
     module_name = "CameraLegacy",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

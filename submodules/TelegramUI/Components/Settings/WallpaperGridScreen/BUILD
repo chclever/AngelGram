@@ -4,6 +4,7 @@ swift_library(
     name = "WallpaperGridScreen",
     module_name = "WallpaperGridScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

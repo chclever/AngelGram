@@ -4,6 +4,7 @@ swift_library(
     name = "GiftRemainingCountComponent",
     module_name = "GiftRemainingCountComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "CommunityPrivateChatScreen",
     module_name = "CommunityPrivateChatScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

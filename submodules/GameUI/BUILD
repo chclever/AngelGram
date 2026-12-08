@@ -4,6 +4,7 @@ swift_library(
     name = "GameUI",
     module_name = "GameUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

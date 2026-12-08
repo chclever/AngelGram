@@ -4,6 +4,7 @@ swift_library(
     name = "BotSettingsScreen",
     module_name = "BotSettingsScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

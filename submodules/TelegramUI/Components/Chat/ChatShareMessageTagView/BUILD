@@ -4,6 +4,7 @@ swift_library(
     name = "ChatShareMessageTagView",
     module_name = "ChatShareMessageTagView",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "SelectablePeerNode",
     module_name = "SelectablePeerNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

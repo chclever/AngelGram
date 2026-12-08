@@ -46,6 +46,7 @@ swift_library(
     name = "ChatInputDictation",
     module_name = "ChatInputDictation",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -78,6 +79,7 @@ swift_library(
     name = "ChatInputDictationTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatInputDictation",

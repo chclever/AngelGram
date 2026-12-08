@@ -4,6 +4,7 @@ swift_library(
     name = "LanguageLinkPreviewUI",
     module_name = "LanguageLinkPreviewUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

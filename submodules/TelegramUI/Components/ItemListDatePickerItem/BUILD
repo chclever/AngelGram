@@ -4,6 +4,7 @@ swift_library(
     name = "ItemListDatePickerItem",
     module_name = "ItemListDatePickerItem",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ChatSendAudioMessageContextPreview",
     module_name = "ChatSendAudioMessageContextPreview",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

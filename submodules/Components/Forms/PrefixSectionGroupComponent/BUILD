@@ -4,6 +4,7 @@ swift_library(
     name = "PrefixSectionGroupComponent",
     module_name = "PrefixSectionGroupComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

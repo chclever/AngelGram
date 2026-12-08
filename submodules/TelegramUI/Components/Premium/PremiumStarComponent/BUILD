@@ -4,6 +4,7 @@ swift_library(
     name = "PremiumStarComponent",
     module_name = "PremiumStarComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

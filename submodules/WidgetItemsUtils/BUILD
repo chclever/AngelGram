@@ -4,6 +4,7 @@ swift_library(
     name = "WidgetItemsUtils",
     module_name = "WidgetItemsUtils",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

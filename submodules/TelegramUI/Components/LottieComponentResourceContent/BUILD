@@ -4,6 +4,7 @@ swift_library(
     name = "LottieComponentResourceContent",
     module_name = "LottieComponentResourceContent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

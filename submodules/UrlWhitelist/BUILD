@@ -4,6 +4,7 @@ swift_library(
     name = "UrlWhitelist",
     module_name = "UrlWhitelist",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

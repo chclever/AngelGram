@@ -6,6 +6,7 @@ swift_library(
     name = "ChatRichTextEditorComposer",
     module_name = "ChatRichTextEditorComposer",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -42,6 +43,7 @@ swift_library(
     name = "ChatRichTextEditorComposerTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatRichTextEditorComposer",

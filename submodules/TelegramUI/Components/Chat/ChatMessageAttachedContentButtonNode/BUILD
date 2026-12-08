@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageAttachedContentButtonNode",
     module_name = "ChatMessageAttachedContentButtonNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "ImageTransparency",
     module_name = "ImageTransparency",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         #"-warnings-as-errors",

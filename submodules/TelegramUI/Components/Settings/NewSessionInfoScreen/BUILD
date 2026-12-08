@@ -4,6 +4,7 @@ swift_library(
     name = "NewSessionInfoScreen",
     module_name = "NewSessionInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "VideoPlaybackControlsComponent",
     module_name = "VideoPlaybackControlsComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

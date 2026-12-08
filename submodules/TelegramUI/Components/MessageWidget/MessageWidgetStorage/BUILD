@@ -8,6 +8,7 @@ swift_library(
     name = "MessageWidgetStorage",
     module_name = "MessageWidgetStorage",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -27,6 +28,7 @@ swift_library(
     name = "MessageWidgetStorageTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":MessageWidgetStorage",

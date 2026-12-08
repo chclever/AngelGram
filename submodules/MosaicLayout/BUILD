@@ -4,6 +4,7 @@ swift_library(
     name = "MosaicLayout",
     module_name = "MosaicLayout",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

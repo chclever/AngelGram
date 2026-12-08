@@ -4,6 +4,7 @@ swift_library(
     name = "ChatTimerScreen",
     module_name = "ChatTimerScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

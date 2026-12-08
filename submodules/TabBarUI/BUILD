@@ -4,6 +4,7 @@ swift_library(
     name = "TabBarUI",
     module_name = "TabBarUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

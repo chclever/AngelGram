@@ -4,6 +4,7 @@ swift_library(
     name = "ICloudResources",
     module_name = "ICloudResources",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

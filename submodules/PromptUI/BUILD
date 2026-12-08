@@ -4,6 +4,7 @@ swift_library(
     name = "PromptUI",
     module_name = "PromptUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

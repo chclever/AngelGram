@@ -4,6 +4,7 @@ swift_library(
     name = "TelegramPermissions",
     module_name = "TelegramPermissions",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

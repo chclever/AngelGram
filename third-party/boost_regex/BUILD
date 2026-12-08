@@ -6,8 +6,14 @@ objc_library(
     enable_modules = True,
     module_name = "boost_regex",
     srcs = glob([
+        "Sources/**/*.c",
+        "Sources/**/*.cpp",
+        "Sources/**/*.h",
+        "Sources/**/*.hpp",
     ], allow_empty=True),
     hdrs = glob([
+        "include/**/*.h",
+        "include/**/*.hpp",
     ], allow_empty=True),
     includes = [
         "include",

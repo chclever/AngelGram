@@ -6,6 +6,7 @@ swift_library(
     name = "TelegramVoip",
     module_name = "TelegramVoip",
     srcs = glob([
+        "Sources/**/*.swift",
     ], exclude = [
         "Sources/macOS/**/*",
     ]),
@@ -33,6 +34,7 @@ swift_library(
     name = "TelegramVoipTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TelegramVoip",

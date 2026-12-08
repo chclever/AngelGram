@@ -4,6 +4,7 @@ swift_library(
     name = "WalletStakingScreen",
     module_name = "WalletStakingScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

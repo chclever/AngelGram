@@ -4,6 +4,7 @@ swift_library(
     name = "ChatListSearchFiltersContainerNode",
     module_name = "ChatListSearchFiltersContainerNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

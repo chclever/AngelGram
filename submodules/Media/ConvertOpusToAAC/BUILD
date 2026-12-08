@@ -4,6 +4,7 @@ swift_library(
     name = "ConvertOpusToAAC",
     module_name = "ConvertOpusToAAC",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

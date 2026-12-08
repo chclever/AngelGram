@@ -6,8 +6,11 @@ objc_library(
     enable_modules = True,
     module_name = "libphonenumber",
     srcs = glob([
+        "Sources/*.m",
+        "Sources/*.h",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

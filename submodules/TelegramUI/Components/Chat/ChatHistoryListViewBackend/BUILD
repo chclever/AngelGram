@@ -6,6 +6,7 @@ swift_library(
     name = "ChatHistoryListViewBackend",
     module_name = "ChatHistoryListViewBackend",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -33,6 +34,7 @@ swift_library(
     name = "ChatHistoryListViewBackendTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatHistoryListViewBackend",

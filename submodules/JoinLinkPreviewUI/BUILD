@@ -4,6 +4,7 @@ swift_library(
     name = "JoinLinkPreviewUI",
     module_name = "JoinLinkPreviewUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

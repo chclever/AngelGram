@@ -4,6 +4,7 @@ swift_library(
     name = "ReactionImageComponent",
     module_name = "ReactionImageComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

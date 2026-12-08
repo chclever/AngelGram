@@ -4,6 +4,7 @@ swift_library(
     name = "GroupStickerPackSetupController",
     module_name = "GroupStickerPackSetupController",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

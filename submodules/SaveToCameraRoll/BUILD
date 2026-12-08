@@ -4,6 +4,7 @@ swift_library(
     name = "SaveToCameraRoll",
     module_name = "SaveToCameraRoll",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

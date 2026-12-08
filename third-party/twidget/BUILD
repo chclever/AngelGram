@@ -31,6 +31,8 @@ litehtml_copts = OPTIMIZE + [
 cc_library(
     name = "litehtml_fork",
     srcs = glob([
+        "LiteHTML/litehtml/src/*.cpp",
+        "LiteHTML/litehtml/src/*.h",
     ]),
     hdrs = glob(["LiteHTML/litehtml/include/**/*.h"]),
     includes = [
@@ -63,6 +65,10 @@ objc_library(
     module_name = "LiteHTML",
     enable_modules = True,
     srcs = glob([
+        "LiteHTML/*.mm",
+        "LiteHTML/*.h",
+        "LiteHTML/core/*.cpp",
+        "LiteHTML/core/*.h",
     ], exclude = ["LiteHTML/core/lhx_painter.h", "LiteHTML/LHHostSupport.h"]),
     hdrs = glob(["LiteHTML/include/*.h"]),
     # The public LHDocumentPainting.h includes "../core/lhx_painter.h" (C++, so not part of the module
@@ -211,6 +217,7 @@ objc_library(
         "-Ithird-party/twidget/LiteHTML",
         # AppKit's NSValue/NSGeometry spellings on iOS, and the corpus directory: see LHTestShim.h.
         "-include",
+        "third-party/twidget/tests/LiteHTMLTests/LHTestShim.h",
     ],
     data = [":TwidgetExampleChats"],
     sdk_frameworks = [
@@ -254,6 +261,9 @@ filegroup(
     name = "ScanSources",
     testonly = True,
     srcs = glob([
+        "LiteHTML/litehtml/src/*.cpp",
+        "LiteHTML/litehtml/src/*.h",
+        "LiteHTML/litehtml/include/**/*.h",
     ]),
     visibility = ["//submodules/TelegramUI/Components/MessageWidget/WidgetRuntime:__pkg__"],
 )

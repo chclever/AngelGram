@@ -4,6 +4,7 @@ swift_library(
     name = "ChatRecordingViewOnceButtonNode",
     module_name = "ChatRecordingViewOnceButtonNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

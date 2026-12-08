@@ -4,6 +4,7 @@ swift_library(
     name = "RankChatPreviewItem",
     module_name = "RankChatPreviewItem",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

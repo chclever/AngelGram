@@ -12,6 +12,8 @@ gumbo_copts = [
 cc_library(
     name = "gumbo",
     srcs = glob([
+        "src/*.c",
+        "src/*.h",
     ]),
     hdrs = glob(["include/**/*.h"]),
     includes = ["include"],
@@ -96,6 +98,9 @@ filegroup(
     name = "ScanSources",
     testonly = True,
     srcs = glob([
+        "src/*.c",
+        "src/*.h",
+        "include/**/*.h",
     ]),
     visibility = ["//submodules/TelegramUI/Components/MessageWidget/WidgetRuntime:__pkg__"],
 )

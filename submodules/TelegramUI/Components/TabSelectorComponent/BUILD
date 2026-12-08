@@ -4,6 +4,7 @@ swift_library(
     name = "TabSelectorComponent",
     module_name = "TabSelectorComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

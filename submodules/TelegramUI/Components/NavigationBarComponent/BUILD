@@ -6,6 +6,7 @@ swift_library(
     name = "NavigationBarComponent",
     module_name = "NavigationBarComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "NavigationBarComponentTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":NavigationBarComponent",

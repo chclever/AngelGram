@@ -8,6 +8,7 @@ swift_library(
     name = "RichTextEditorCore",
     module_name = "RichTextEditorCore",
     srcs = glob([
+        "Sources/RichTextEditorCore/**/*.swift",
     ]),
     visibility = [
         "//visibility:public",
@@ -69,9 +70,13 @@ objc_library(
     module_name = "RichTextInputDecObjC",
     enable_modules = True,
     srcs = glob([
+        "Sources/RichTextInputDecObjC/**/*.m",
+        "Sources/RichTextInputDecObjC/**/*.h",
     ], exclude = [
+        "Sources/RichTextInputDecObjC/include/**/*.h",
     ], allow_empty = False),
     hdrs = glob([
+        "Sources/RichTextInputDecObjC/include/**/*.h",
     ]),
     includes = [
         "Sources/RichTextInputDecObjC/include",
@@ -110,8 +115,11 @@ objc_library(
     module_name = "RichTextInputDecUpstream",
     enable_modules = True,
     srcs = glob([
+        "Sources/RichTextInputDecUpstream/**/*.m",
+        "Sources/RichTextInputDecUpstream/Internal/**/*.h",
     ], allow_empty = False),
     hdrs = glob([
+        "Sources/RichTextInputDecUpstream/include/**/*.h",
     ]),
     includes = [
         # PUBLIC only. `includes` propagates transitively, so anything listed here lands on the
@@ -145,8 +153,10 @@ objc_library(
     module_name = "RichTextInputDecHost",
     enable_modules = True,
     srcs = glob([
+        "Sources/RichTextInputDecHost/**/*.m",
     ], allow_empty = False),
     hdrs = glob([
+        "Sources/RichTextInputDecHost/include/**/*.h",
     ]),
     includes = [
         "Sources/RichTextInputDecHost/include",
@@ -180,6 +190,7 @@ swift_library(
     name = "RichTextEngineEditor",
     module_name = "RichTextEngineEditor",
     srcs = glob([
+        "Sources/RichTextEngineEditor/**/*.swift",
     ], allow_empty = False),
     copts = [
         "-warnings-as-errors",
@@ -199,6 +210,7 @@ swift_library(
     name = "RichTextEditorUIKit",
     module_name = "RichTextEditorUIKit",
     srcs = glob([
+        "Sources/RichTextEditorUIKit/**/*.swift",
     ], exclude = [
         # PHASE 2 OF THE INPUTDEC PORT — the adapter over the REAL upstream engine
         # (`IDUpstreamInputBackend`). It `import`s `RichTextInputDecUpstream`, so compiling it into
@@ -223,6 +235,7 @@ swift_library(
         #
         # Remove BOTH — this exclude and the `deps` prohibition — in the same commit, if this
         # adapter is ever to compile into the app.
+        "Sources/RichTextEditorUIKit/InputBackend/InputDec/Upstream/**/*.swift",
     ]),
     # Task B6: enables the InputDec backend's isSupported() gate (Swift needs `swiftc -D`, not a
     # C preprocessor define, hence `copts` rather than `defines`). Mirrors Package.swift's

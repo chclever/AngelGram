@@ -6,6 +6,7 @@ swift_library(
     name = "WebUI",
     module_name = "WebUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -72,6 +73,7 @@ swift_library(
     name = "WebUITestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":WebUI",

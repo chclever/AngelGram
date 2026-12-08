@@ -6,6 +6,7 @@ swift_library(
     name = "UrlHandling",
     module_name = "UrlHandling",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -28,6 +29,7 @@ swift_library(
     name = "UrlHandlingTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":UrlHandling",

@@ -168,6 +168,14 @@ genrule(
 )
 
 sources = glob([
+    "Sources/**/*.m",
+    "Sources/**/*.mm",
+    "Sources/**/*.h",
+    "tgcalls/tgcalls/**/*.h",
+    "tgcalls/tgcalls/**/*.hpp",
+    "tgcalls/tgcalls/**/*.cpp",
+    "tgcalls/tgcalls/**/*.mm",
+    "tgcalls/tgcalls/**/*.m",
 ], allow_empty=True, exclude = [
     "tgcalls/tgcalls/legacy/**",
     "tgcalls/tgcalls/platform/tdesktop/**",
@@ -205,6 +213,18 @@ av1_sources = [
 ]
 
 sources = glob([
+    "Sources/**/*.m",
+    "Sources/**/*.mm",
+    "Sources/**/*.h",
+    "tgcalls/tgcalls/**/*.h",
+    "tgcalls/tgcalls/**/*.hpp",
+    "tgcalls/tgcalls/platform/darwin/**/*.cpp",
+    "tgcalls/tgcalls/platform/darwin/**/*.m",
+    "tgcalls/tgcalls/platform/darwin/**/*.mm",
+    "tgcalls/tgcalls/platform/darwin/**/*.cc",
+    "tgcalls/tgcalls/platform/darwin/**/*.c",
+    "tgcalls/tgcalls/third-party/**/*.cpp",
+    "tgcalls/tgcalls/utils/**/*.cpp",
 ], allow_empty=True, exclude = [
     "tgcalls/tgcalls/legacy/**",
     "tgcalls/tgcalls/platform/tdesktop/**",
@@ -319,6 +339,7 @@ objc_library(
     module_name = "TgVoipWebrtc",
     srcs = sources,
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     copts = [
         "-I{}/tgcalls/tgcalls".format(package_name()),
@@ -924,6 +945,11 @@ cc_test(
 cc_library(
     name = "tgcalls_core",
     srcs = glob([
+        "tgcalls/tgcalls/**/*.h",
+        "tgcalls/tgcalls/**/*.hpp",
+        "tgcalls/tgcalls/platform/fake/**/*.cpp",
+        "tgcalls/tgcalls/third-party/**/*.cpp",
+        "tgcalls/tgcalls/utils/**/*.cpp",
     ], allow_empty=True, exclude = [
         "tgcalls/tgcalls/legacy/**",
         "tgcalls/tgcalls/platform/tdesktop/**",

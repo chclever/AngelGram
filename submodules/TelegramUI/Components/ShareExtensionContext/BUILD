@@ -4,6 +4,7 @@ swift_library(
     name = "ShareExtensionContext",
     module_name = "ShareExtensionContext",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

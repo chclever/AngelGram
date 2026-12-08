@@ -4,6 +4,7 @@ swift_library(
     name = "PeerCopyProtectionInfoScreen",
     module_name = "PeerCopyProtectionInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

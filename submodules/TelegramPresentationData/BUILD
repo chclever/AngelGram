@@ -6,6 +6,7 @@ swift_library(
     name = "TelegramPresentationData",
     module_name = "TelegramPresentationData",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -34,6 +35,7 @@ swift_library(
     name = "TelegramPresentationDataTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":TelegramPresentationData",

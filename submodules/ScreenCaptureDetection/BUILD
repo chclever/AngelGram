@@ -4,6 +4,7 @@ swift_library(
     name = "ScreenCaptureDetection",
     module_name = "ScreenCaptureDetection",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

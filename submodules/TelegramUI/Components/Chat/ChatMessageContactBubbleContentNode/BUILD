@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageContactBubbleContentNode",
     module_name = "ChatMessageContactBubbleContentNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

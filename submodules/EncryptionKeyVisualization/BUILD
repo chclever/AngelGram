@@ -4,6 +4,7 @@ swift_library(
     name = "EncryptionKeyVisualization",
     module_name = "EncryptionKeyVisualization",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

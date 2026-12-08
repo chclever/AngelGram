@@ -4,6 +4,7 @@ swift_library(
     name = "AttachmentTextInputPanelNode",
     module_name = "AttachmentTextInputPanelNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

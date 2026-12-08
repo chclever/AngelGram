@@ -6,8 +6,10 @@ objc_library(
     enable_modules = True,
     module_name = "MurMurHash32",
     srcs = glob([
+        "Sources/*.m",
     ]),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
         "PublicHeaders",

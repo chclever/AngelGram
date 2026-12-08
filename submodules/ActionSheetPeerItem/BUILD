@@ -4,6 +4,7 @@ swift_library(
     name = "ActionSheetPeerItem",
     module_name = "ActionSheetPeerItem",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

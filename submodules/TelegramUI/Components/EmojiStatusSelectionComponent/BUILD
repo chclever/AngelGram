@@ -4,6 +4,7 @@ swift_library(
     name = "EmojiStatusSelectionComponent",
     module_name = "EmojiStatusSelectionComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

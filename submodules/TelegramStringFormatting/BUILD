@@ -6,6 +6,7 @@ swift_library(
     name = "TelegramStringFormatting",
     module_name = "TelegramStringFormatting",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

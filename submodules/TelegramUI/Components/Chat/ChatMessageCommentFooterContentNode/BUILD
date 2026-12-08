@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageCommentFooterContentNode",
     module_name = "ChatMessageCommentFooterContentNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

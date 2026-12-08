@@ -4,6 +4,7 @@ swift_library(
     name = "ChatNewThreadInfoItem",
     module_name = "ChatNewThreadInfoItem",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

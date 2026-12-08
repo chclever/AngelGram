@@ -4,6 +4,7 @@ swift_library(
     name = "GiftStoreScreen",
     module_name = "GiftStoreScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

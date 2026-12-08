@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageUnlockMediaNode",
     module_name = "ChatMessageUnlockMediaNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "TableComponent",
     module_name = "TableComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

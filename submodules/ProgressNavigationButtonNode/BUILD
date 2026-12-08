@@ -4,6 +4,7 @@ swift_library(
     name = "ProgressNavigationButtonNode",
     module_name = "ProgressNavigationButtonNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

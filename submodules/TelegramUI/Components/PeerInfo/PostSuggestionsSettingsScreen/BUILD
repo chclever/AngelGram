@@ -4,6 +4,7 @@ swift_library(
     name = "PostSuggestionsSettingsScreen",
     module_name = "PostSuggestionsSettingsScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

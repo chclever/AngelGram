@@ -6,6 +6,7 @@ swift_library(
     name = "PeerInfoRatingComponent",
     module_name = "PeerInfoRatingComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,6 +26,7 @@ swift_library(
     name = "PeerInfoRatingComponentTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     data = [
         "//submodules/TelegramUI:ProfileLevelResources",

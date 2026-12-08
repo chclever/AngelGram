@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageInstantVideoBubbleContentNode",
     module_name = "ChatMessageInstantVideoBubbleContentNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

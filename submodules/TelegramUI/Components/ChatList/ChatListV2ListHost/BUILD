@@ -8,6 +8,7 @@ swift_library(
     name = "ChatListV2ListHost",
     module_name = "ChatListV2ListHost",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -25,6 +26,7 @@ swift_library(
     name = "ChatListV2ListHostTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatListV2ListHost",

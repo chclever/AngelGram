@@ -4,6 +4,7 @@ swift_library(
     name = "StarsImageComponent",
     module_name = "StarsImageComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

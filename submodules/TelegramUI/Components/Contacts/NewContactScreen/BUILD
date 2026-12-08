@@ -4,6 +4,7 @@ swift_library(
     name = "NewContactScreen",
     module_name = "NewContactScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

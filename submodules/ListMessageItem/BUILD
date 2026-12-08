@@ -4,6 +4,7 @@ swift_library(
     name = "ListMessageItem",
     module_name = "ListMessageItem",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

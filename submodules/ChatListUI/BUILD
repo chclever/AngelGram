@@ -6,6 +6,7 @@ swift_library(
     name = "ChatListUI",
     module_name = "ChatListUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

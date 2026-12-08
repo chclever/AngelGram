@@ -4,6 +4,7 @@ swift_library(
     name = "PersistentStringHash",
     module_name = "PersistentStringHash",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -4,6 +4,7 @@ swift_library(
     name = "WalletCollectibleHeaderComponent",
     module_name = "WalletCollectibleHeaderComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

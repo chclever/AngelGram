@@ -4,6 +4,7 @@ swift_library(
     name = "AppLockState",
     module_name = "AppLockState",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     deps = [
         "//submodules/MonotonicTime:MonotonicTime",

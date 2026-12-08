@@ -4,6 +4,7 @@ swift_library(
     name = "ImageContentAnalysis",
     module_name = "ImageContentAnalysis",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         #"-warnings-as-errors",

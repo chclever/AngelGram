@@ -6,8 +6,11 @@ objc_library(
     module_name = "AppBundle",
     enable_modules = True,
     srcs = glob([
+        "Sources/**/*.m",
+        "Sources/**/*.h",
     ], allow_empty=True),
     hdrs = glob([
+        "PublicHeaders/**/*.h",
     ]),
     includes = [
        "PublicHeaders", 

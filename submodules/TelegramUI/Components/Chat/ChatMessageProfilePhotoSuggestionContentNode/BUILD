@@ -4,6 +4,7 @@ swift_library(
     name = "ChatMessageProfilePhotoSuggestionContentNode",
     module_name = "ChatMessageProfilePhotoSuggestionContentNode",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "ChatMessageBackground",
     module_name = "ChatMessageBackground",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -26,6 +27,7 @@ swift_library(
     name = "ChatMessageBackgroundTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatMessageBackground",

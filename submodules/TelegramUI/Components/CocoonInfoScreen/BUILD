@@ -4,6 +4,7 @@ swift_library(
     name = "CocoonInfoScreen",
     module_name = "CocoonInfoScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

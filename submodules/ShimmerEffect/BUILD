@@ -4,6 +4,7 @@ swift_library(
     name = "ShimmerEffect",
     module_name = "ShimmerEffect",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

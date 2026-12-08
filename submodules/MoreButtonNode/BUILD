@@ -4,6 +4,7 @@ swift_library(
     name = "MoreButtonNode",
     module_name = "MoreButtonNode",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

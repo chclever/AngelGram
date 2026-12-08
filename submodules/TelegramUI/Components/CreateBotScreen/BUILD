@@ -6,6 +6,7 @@ swift_library(
     name = "CreateBotScreen",
     module_name = "CreateBotScreen",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -41,6 +42,7 @@ swift_library(
     name = "CreateBotScreenTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":CreateBotScreen",

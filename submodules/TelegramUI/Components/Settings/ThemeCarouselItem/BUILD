@@ -4,6 +4,7 @@ swift_library(
     name = "ThemeCarouselItem",
     module_name = "ThemeCarouselItem",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -6,6 +6,7 @@ swift_library(
     name = "AlertComponent",
     module_name = "AlertComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -37,6 +38,7 @@ swift_library(
     name = "AlertComponentTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":AlertComponent",

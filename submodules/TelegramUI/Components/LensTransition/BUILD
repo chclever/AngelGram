@@ -16,6 +16,7 @@ swift_library(
     name = "LensTransition",
     module_name = "LensTransition",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

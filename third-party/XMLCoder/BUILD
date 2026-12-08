@@ -4,6 +4,7 @@ swift_library(
     name = "XMLCoder",
     module_name = "XMLCoder",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-suppress-warnings",

@@ -4,6 +4,7 @@ swift_library(
     name = "MediaPasteboardUI",
     module_name = "MediaPasteboardUI",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

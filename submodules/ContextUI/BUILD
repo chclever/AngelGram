@@ -4,6 +4,7 @@ swift_library(
     name = "ContextUI",
     module_name = "ContextUI",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

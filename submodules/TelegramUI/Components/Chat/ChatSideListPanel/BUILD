@@ -6,6 +6,7 @@ swift_library(
     name = "ChatSideListPanel",
     module_name = "ChatSideListPanel",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -27,6 +28,7 @@ swift_library(
     name = "ChatSideListPanelTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":ChatSideListPanel",

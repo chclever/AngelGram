@@ -4,6 +4,7 @@ swift_library(
     name = "SheetComponent",
     module_name = "SheetComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

@@ -43,6 +43,7 @@ swift_library(
     name = "PremiumDiamondComponent",
     module_name = "PremiumDiamondComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

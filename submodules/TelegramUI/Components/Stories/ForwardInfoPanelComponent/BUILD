@@ -4,6 +4,7 @@ swift_library(
     name = "ForwardInfoPanelComponent",
     module_name = "ForwardInfoPanelComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

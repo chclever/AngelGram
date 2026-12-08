@@ -6,6 +6,7 @@ swift_library(
     name = "EntityKeyboard",
     module_name = "EntityKeyboard",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
@@ -68,6 +69,7 @@ swift_library(
     name = "EntityKeyboardTestsLib",
     testonly = True,
     srcs = glob([
+        "Tests/**/*.swift",
     ]),
     deps = [
         ":EntityKeyboard",

@@ -4,6 +4,7 @@ swift_library(
     name = "ViewControllerComponent",
     module_name = "ViewControllerComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

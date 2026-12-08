@@ -4,6 +4,7 @@ swift_library(
     name = "ProgressIndicatorComponent",
     module_name = "ProgressIndicatorComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

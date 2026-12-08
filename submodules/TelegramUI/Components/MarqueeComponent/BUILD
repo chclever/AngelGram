@@ -4,6 +4,7 @@ swift_library(
     name = "MarqueeComponent",
     module_name = "MarqueeComponent",
     srcs = glob([
+        "Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",

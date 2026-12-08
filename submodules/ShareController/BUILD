@@ -4,6 +4,7 @@ swift_library(
     name = "ShareController",
     module_name = "ShareController",
     srcs = glob([
+		"Sources/**/*.swift",
     ]),
     copts = [
         "-warnings-as-errors",
