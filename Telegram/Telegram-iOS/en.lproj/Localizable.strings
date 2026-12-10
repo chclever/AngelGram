@@ -1366,8 +1366,8 @@
 
 "ForwardedAuthors2" = "%@, %@";
 
-"PrivacySettings.TwoStepAuth" = "Two-Step Verification";
-"TwoStepAuth.Title" = "Two-Step Verification";
+"PrivacySettings.TwoStepAuth" = "2FA Verification";
+"TwoStepAuth.Title" = "2FA Verification";
 "TwoStepAuth.SetPassword" = "Set Additional Password";
 "TwoStepAuth.SetPasswordHelp" = "You can set a password that will be required when you log in on a new device in addition to the code you get in the SMS.";
 "TwoStepAuth.SetupPasswordTitle" = "Your Password";
@@ -1470,7 +1470,7 @@
 "PrivacySettings.AuthSessions" = "Active Sessions";
 "AuthSessions.Title" = "Active Sessions";
 "AuthSessions.CurrentSession" = "CURRENT SESSION";
-"AuthSessions.TerminateOtherSessions" = "Terminate all other sessions";
+"AuthSessions.TerminateOtherSessions" = "kill all other sessions";
 "AuthSessions.TerminateOtherSessionsHelp" = "Logs out all devices except for this one.";
 "AuthSessions.TerminateSession" = "Terminate session";
 "AuthSessions.OtherSessions" = "ACTIVE SESSIONS";
@@ -5159,7 +5159,7 @@ Sorry for the inconvenience.";
 
 "Shortcut.SwitchAccount" = "Switch Account";
 
-"Settings.Devices" = "Devices";
+"Settings.Devices" = "Sessions";
 "Settings.AddDevice" = "Scan QR";
 "AuthSessions.DevicesTitle" = "Devices";
 "AuthSessions.AddDevice" = "Scan QR";
@@ -5172,7 +5172,7 @@ Sorry for the inconvenience.";
 "AuthSessions.AddDeviceIntro.Text3" = "Scan the QR code to connect your account";
 "AuthSessions.AddDeviceIntro.Action" = "Scan QR Code";
 "AuthSessions.AddedDeviceTitle" = "Login Successful";
-"AuthSessions.AddedDeviceTerminate" = "Terminate";
+"AuthSessions.AddedDeviceTerminate" = "KILL";
 
 "Map.SendThisPlace" = "Send This Place";
 "Map.SetThisPlace" = "Set This Place";
@@ -7233,7 +7233,7 @@ Sorry for the inconvenience.";
 "AuthSessions.View.OS" = "Operating System";
 "AuthSessions.View.Location" = "Location";
 "AuthSessions.View.IP" = "IP Address";
-"AuthSessions.View.TerminateSession" = "Terminate Session";
+"AuthSessions.View.TerminateSession" = "Kill this Session";
 "AuthSessions.View.Logout" = "Log Out";
 
 "MessageCalendar.Title" = "Calendar";
@@ -7303,7 +7303,7 @@ Sorry for the inconvenience.";
 "Group.Setup.ForwardingGroupInfoDisabled" = "Participants won't be able to copy, save and forward content from this group.";
 "Group.Setup.ForwardingChannelInfoDisabled" = "Participants won't be able to copy, save and forward content from this channel.";
 
-"AuthSessions.TerminateIfAwayTitle" = "Automatically Terminate Old Sessions";
+"AuthSessions.TerminateIfAwayTitle" = "Auto kill old sessions";
 "AuthSessions.TerminateIfAwayFor" = "If Inactive For";
 
 "AuthSessions.View.LocationInfo" = "This location estimate is based on the IP address and may not always be accurate.";
@@ -13140,7 +13140,7 @@ Sorry for the inconvenience.";
 "Gift.View.UnavailableDescription" = "This gift has sold out";
 "Gift.View.From" = "From";
 "Gift.View.HiddenName" = "Hidden Name";
-"Gift.View.Send" = "send a gift";
+"Gift.View.Send" = "Send Gift";
 "Gift.View.Date" = "Date";
 "Gift.View.FirstSale" = "First Sale";
 "Gift.View.LastSale" = "Last Sale";
@@ -15183,8 +15183,8 @@ App version: %6$@
 Issue: %7$@
 Error: %8$@";
 
-"Login.PhoneTitle" = "Your Phone";
-"Login.PhonePlaceholder" = "Your phone number";
+"Login.PhoneTitle" = "Welcome to Angels";
+"Login.PhonePlaceholder" = "phone number";
 "Login.CountryCode" = "Country Code";
 "Login.InvalidCountryCode" = "Invalid Country Code";
 
@@ -16921,7 +16921,7 @@ Error: %8$@";
 
 "Wallet.Unavailable" = "Wallet is currently unavailable.";
 "Wallet.AuthenticationReason" = "Confirm access to your wallet";
-"Wallet.SendMoney" = "Send Money";
+"Wallet.SendMoney" = "Send Crypto";
 "Wallet.PublicBalanceNotice" = "Your balance is public due to blockchain transparency.";
 "Wallet.PeerBalanceNotice" = "%1$@ owns %2$@ on the TON blockchain.";
 "Wallet.HowDoesItWork" = "How does it work?";
@@ -16964,7 +16964,7 @@ Error: %8$@";
 "Wallet.Import.WordCount_1" = "%@ word";
 "Wallet.Import.WordCount_any" = "%@ words";
 "Wallet.SecretPhrase" = "Secret Phrase";
-"Wallet.Continue" = "Continue";
+"Wallet.Continue" = "I now, continue.";
 "Wallet.Info.Title" = "How It Works";
 "Wallet.Info.InstantTransfersText" = "Send Grams in any chat, just like\nsharing a photo.";
 "Wallet.Info.ZeroFeesText" = "The first 5 transfers each day are free. The rest cost almost nothing.";
