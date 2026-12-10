@@ -324,7 +324,7 @@ filegroup(
 filegroup(
     name = "DefaultIcon",
     srcs = glob([
-        "Telegram-iOS/AppIcons.xcassets/BlueIcon.appiconset/*.png",
+        "Telegram-iOS/AppIcons.xcassets/BlueIcon.appiconset/**/*",
     ]),
 )
 
@@ -2049,7 +2049,9 @@ ios_application(
         ":RequiredDeviceCapabilitiesPlist",
         ":UrlTypesInfoPlist",
     ],
-    app_icons = [ ":{}_icon".format(name) for name in composer_icon_folders ],
+    app_icons = [
+        ":DefaultIcon",
+    ] + [":{}_icon".format(name) for name in composer_icon_folders],
     alternate_icons = [
         ":{}".format(name) for name in alternate_icon_folders
     ],
