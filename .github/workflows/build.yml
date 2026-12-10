@@ -5,6 +5,14 @@ on:
     branches: [ main, master ]
 
   workflow_dispatch:
+    inputs:
+      configuration:
+        description: "release_arm64 = optimized (slow), debug_arm64 = much faster, bigger and slower app"
+        type: choice
+        options:
+          - release_arm64
+          - debug_arm64
+        default: release_arm64
 
 permissions:
   contents: write
@@ -12,6 +20,10 @@ permissions:
 jobs:
   build:
     runs-on: xcode-27
+
+    env:
+      # a push has no inputs, so it builds the optimized configuration as before
+      CONFIGURATION: ${{ github.event.inputs.configuration || 'release_arm64' }}
 
     steps:
       - name: Checkout repository
@@ -44,6 +56,16 @@ jobs:
           sudo rm -rf /Users/Shared/telegram-ios
           cp -R "$GITHUB_WORKSPACE" /Users/Shared/telegram-ios
 
+      # Bazel's disk cache: compiled results of earlier runs, so an unchanged module is not built again.
+      # The source and bazel paths below are fixed on purpose, otherwise the cache would never hit.
+      - name: Restore Bazel disk cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/bazel-disk-cache
+          key: bazel-disk-${{ runner.os }}-${{ runner.arch }}-${{ env.CONFIGURATION }}-${{ github.run_id }}
+          restore-keys: |
+            bazel-disk-${{ runner.os }}-${{ runner.arch }}-${{ env.CONFIGURATION }}-
+
       - name: Build the App
         run: |
           set -ex
@@ -66,37 +88,37 @@ jobs:
           echo "APP_VERSION=$APP_VERSION" >> "$GITHUB_ENV"
 
           python3 build-system/Make/ImportCertificates.py --path build-system/fake-codesigning/certs
+
+          mkdir -p "$HOME/bazel-disk-cache"
+
+          # Make.py copies Telegram.ipa and Telegram.DSYMs.zip from bazel-bin into --outputBuildArtifactsPath
           python3 -u build-system/Make/Make.py \
             --bazelUserRoot="$BAZEL_USER_ROOT" \
+            --cacheDir="$HOME/bazel-disk-cache" \
             build \
             --configurationPath="build-system/appstore-configuration.json" \
             --codesigningInformationPath=build-system/fake-codesigning \
-            --configuration=release_arm64 \
-            --buildNumber="$BUILD_NUMBER"
+            --configuration="$CONFIGURATION" \
+            --buildNumber="$BUILD_NUMBER" \
+            --outputBuildArtifactsPath="$SOURCE_DIR/build/artifacts"
 
-          # collect ipa
-          OUTPUT_PATH="build/artifacts"
-          rm -rf "$OUTPUT_PATH"
-          mkdir -p "$OUTPUT_PATH"
-          for f in bazel-out/applebin_ios-ios_arm*-opt-ST-*/bin/Telegram/Telegram.ipa; do
-            cp "$f" "$OUTPUT_PATH/"
-          done
+          ls -la "$SOURCE_DIR/build/artifacts"
 
-          # collect dsym
-          rm -rf build/DSYMs
-          mkdir -p build/DSYMs
-          for f in bazel-out/applebin_ios-ios_arm*-opt-ST-*/bin/Telegram/*.dSYM; do
-            cp -R "$f" build/DSYMs/
-          done
-          zip -r "./$OUTPUT_PATH/Telegram.DSYMs.zip" build/DSYMs 1>/dev/null
+      # Runs even when the build failed or was cancelled, so what was compiled before is kept for the next run.
+      - name: Save Bazel disk cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ~/bazel-disk-cache
+          key: bazel-disk-${{ runner.os }}-${{ runner.arch }}-${{ env.CONFIGURATION }}-${{ github.run_id }}
 
       - name: Create Release and Upload Assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="build-${{ env.BUILD_NUMBER }}"
-          TITLE="Telegram ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }})"
-          NOTES="An unsigned build of Telegram for iOS ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }})"
+          TITLE="Telegram ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }}, ${{ env.CONFIGURATION }})"
+          NOTES="An unsigned build of Telegram for iOS ${{ env.APP_VERSION }} (${{ env.BUILD_NUMBER }}), configuration ${{ env.CONFIGURATION }}"
 
           gh release create "$TAG" \
             /Users/Shared/telegram-ios/build/artifacts/Telegram.ipa \
